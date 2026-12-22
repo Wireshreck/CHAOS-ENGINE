@@ -1,0 +1,8 @@
+// chaos-engine.lang.json — English language file for CHAOS ENGINE (MC 26.3, Fabric 0.19.3+)
+// Place at src/main/resources/assets/chaos-engine/lang/en_us.json
+// KeyDisplayString form: key.<category>.<name> -> "KEY <code>"
+// Display form: <category>.<name> -> readable name shown in settings
+{
+  "key.chaosengine.open": "Open CHAOS ENGINE",
+  "key.chaosengine.debug": "CHAOS ENGINE debug"
+}
