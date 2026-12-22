@@ -18,5 +18,11 @@
     "java": ">=25",
     "minecraft": "~26.3-",
     "fabric-api": "*"
+  },
+  "icons": {
+    "16": "chaos-engine.png",
+    "32": "chaos-engine.png",
+    "48": "chaos-engine.png",
+    "64": "chaos-engine.png"
   }
 }

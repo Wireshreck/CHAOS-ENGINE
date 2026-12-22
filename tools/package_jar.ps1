@@ -22,6 +22,12 @@ function AddFile($zip, $entryPath, $fullPath) {
 AddFile $zip "fabric.mod.json" $fm
 AddFile $zip "data/challenge_presets.json" (Join-Path $staging "data/challenge_presets.json")
 
+# mod icon (if present in staging)
+$icon = Join-Path $staging "chaos-engine.png"
+if (Test-Path $icon) {
+    AddFile $zip "chaos-engine.png" $icon
+}
+
 # classes
 $classFiles = Get-ChildItem $classes -Recurse -Filter "*.class" | Sort-Object FullName
 foreach ($cf in $classFiles) {

@@ -1,2079 +1,2773 @@
-{
-  "generatedAt": "2026-12-21T15:45:00Z",
-  "verifiedCount": 100,
-  "requestedCount": 100,
-  "method": "Presets based on popular Minecraft challenge concepts and short-form content trends. Gameplay mechanics are archetypal challenge concepts common across Minecraft content creators.",
-  "challenges": [
-    {
-      "rank": 1,
-      "title": "Minecraft But Gravity is Reversed",
-      "description": "A minecraft challenge where Gravity is Reversed. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft Challenge",
-      "mechanics": [
-        "Crossbreed two different mob species into hybrid offspring",
-        "Hybrid offspring inherit appearance, strengths and abilities of both parents",
-        "Captured mobs are bred at scale to assemble an army"
-      ],
-      "configurableParameters": [
-        "parentSpeciesA",
-        "parentSpeciesB",
-        "inheritanceRules",
-        "armySize",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "select two parent mobs -> hybrid offspring",
-        "hybrid abilities -> combat and utility tasks",
-        "army assembly -> large-scale world domination"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 2,
-      "title": "Minecraft But Every Mob is Hostile",
-      "description": "A minecraft but series where Every Mob is Hostile. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft But Series",
-      "mechanics": [
-        "Crossbreed two different mob species into hybrid offspring",
-        "Hybrid offspring inherit appearance, strengths and abilities of both parents",
-        "Captured mobs are bred at scale to assemble an army"
-      ],
-      "configurableParameters": [
-        "parentSpeciesA",
-        "parentSpeciesB",
-        "inheritanceRules",
-        "armySize",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "select two parent mobs -> hybrid offspring",
-        "hybrid abilities -> combat and utility tasks",
-        "army assembly -> large-scale world domination"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 3,
-      "title": "Minecraft But You Can't Craft",
-      "description": "A survival challenge where You Can't Craft. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Survival Challenge",
-      "mechanics": [
-        "Every 60 seconds all mobs receive a random item",
-        "Mobs can wield player-type items against the player"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "itemPool",
-        "recipient=allMobs",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "timer tick -> random item assigned to each mob",
-        "armed mob -> direct threat to player"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 4,
-      "title": "Minecraft But Blocks Break Instantly",
-      "description": "A hardcore challenge where Blocks Break Instantly. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Hardcore Challenge",
-      "mechanics": [
-        "Every 60 seconds a random body part is permanently removed",
-        "Each missing body part applies a distinct penalty to movement, mining or combat"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "bodyPartsPerEvent=1",
-        "penaltyType=perPart",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "timer tick -> body part removed",
-        "lost limb -> progressive mobility/mining debuff"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 5,
-      "title": "Minecraft But Mobs Drop Diamonds",
-      "description": "A randomized challenge where Mobs Drop Diamonds. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Randomized Challenge",
-      "mechanics": [
-        "Breaking a block requires correctly pronouncing its name in a random foreign language",
-        "A wrong pronunciation permanently costs a heart"
-      ],
-      "configurableParameters": [
-        "languagePool",
-        "penaltyHearts=1",
-        "gate=pronunciation",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "attempt to mine -> pronunciation prompt",
-        "wrong answer -> heart loss"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 6,
-      "title": "Minecraft But You're Always Glowing",
-      "description": "A mutation challenge where You're Always Glowing. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Mutation Challenge",
-      "mechanics": [
-        "Killing a mob teleports the player to another mob of the same type elsewhere in the world"
-      ],
-      "configurableParameters": [
-        "teleportTarget=sameMobType",
-        "teleportDistance=unbounded",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "mob kill -> location swap to another instance of that mob"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 7,
-      "title": "Minecraft But Every Block is Bedrock",
-      "description": "A game mode challenge where Every Block is Bedrock. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Game Mode Challenge",
-      "mechanics": [
-        "World generation is replaced everywhere by the Deep Dark biome",
-        "Wardens can spawn across the whole map"
-      ],
-      "configurableParameters": [
-        "biomeOverride=deep_dark",
-        "wardenSpawnEnabled=true",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "world gen -> sculk blocks everywhere",
-        "sculk noise -> Warden spawning"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 8,
-      "title": "Minecraft But Mobs Wear Armor",
-      "description": "A modifier challenge where Mobs Wear Armor. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Modifier Challenge",
-      "mechanics": [
-        "Every 60 seconds the global simulation speed changes randomly",
-        "Speed varies between extreme slow motion and extreme fast forward",
-        "Taking damage changes the global world speed"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "minSpeed=0.2x",
-        "maxSpeed=20x",
-        "speedChangePerHit",
-        "speedRange",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "high",
-      "interactions": [
-        "timer tick -> new global tick-rate",
-        "tick-rate -> movement, gravity and mob AI speed",
-        "player damage -> tick-rate change"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 9,
-      "title": "Minecraft But You Skip When You Walk",
-      "description": "A rule change challenge where You Skip When You Walk. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Rule Change Challenge",
-      "mechanics": [
-        "Every killed mob returns as a ghost that follows and haunts the player",
-        "Haunting intensity increases with total kills"
-      ],
-      "configurableParameters": [
-        "ghostSpawnOnKill=true",
-        "hauntIntensityScalesWithKills=true",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "mob kill -> ghost entity",
-        "ghost accumulation -> escalating pressure"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 10,
-      "title": "Minecraft But Every Kill Gives Random Effect",
-      "description": "A extreme survival where Every Kill Gives Random Effect. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Extreme Survival",
-      "mechanics": [
-        "Villagers/mobs can be captured and assigned player-like tasks",
-        "Forced workers chop, mine, farm, smelt, craft and build autonomously"
-      ],
-      "configurableParameters": [
-        "workerCount",
-        "taskQueue",
-        "targetResource",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "assign task -> worker performs it",
-        "gathered resources -> automates player progression"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 11,
-      "title": "Minecraft But No Health Regeneration",
-      "description": "A minecraft challenge where No Health Regeneration. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft Challenge",
-      "mechanics": [
-        "Hundreds of villagers perform large-scale resource gathering and construction",
-        "Workers build a giant statue from rare blocks"
-      ],
-      "configurableParameters": [
-        "villagerCount=200",
-        "resourceTarget=35000",
-        "buildMaterial=gold/diamond/emerald/redstone/coal",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "villager labor -> rare-block stockpile",
-        "stockpile -> giant structure"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 12,
-      "title": "Minecraft But Chests are Trapped",
-      "description": "A minecraft but series where Chests are Trapped. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft But Series",
-      "mechanics": [
-        "Player starts in debt and must earn money to repay it",
-        "Selling collected items is the only repayment mechanism"
-      ],
-      "configurableParameters": [
-        "startingDebt",
-        "itemSellPrices",
-        "goal=debtFree",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "collect items -> sell -> debt reduction"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 13,
-      "title": "Minecraft But Water Hurts You",
-      "description": "A survival challenge where Water Hurts You. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Survival Challenge",
-      "mechanics": [
-        "Picking up any item applies a random potion effect",
-        "Effects can be strongly beneficial or severely harmful"
-      ],
-      "configurableParameters": [
-        "effectPool",
-        "effectDuration",
-        "trigger=itemPickup",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "item pickup -> random status effect",
-        "effect -> buff or survival penalty"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 14,
-      "title": "Minecraft But You Grow Bigger",
-      "description": "A hardcore challenge where You Grow Bigger. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Hardcore Challenge",
-      "mechanics": [
-        "Every 30 seconds the player chooses which of two random keybinds is permanently removed",
-        "Controls progressively disappear"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=30",
-        "choicesPerEvent=2",
-        "removal=permanent",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "timer tick -> two-option choice",
-        "deleted keybind -> loss of that game action"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 15,
-      "title": "Minecraft But Mobs Replace Players",
-      "description": "A randomized challenge where Mobs Replace Players. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Randomized Challenge",
-      "mechanics": [
-        "Every mob is armed with a gun",
-        "Normally passive mobs become hostile"
-      ],
-      "configurableParameters": [
-        "weaponType=gun",
-        "aggression=allMobs",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "mob spawn -> armed hostile",
-        "gunfire -> player damage"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 16,
-      "title": "Minecraft But Random Teleport on Kill",
-      "description": "A mutation challenge where Random Teleport on Kill. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Mutation Challenge",
-      "mechanics": [
-        "Breaking one block makes all other blocks invisible"
-      ],
-      "configurableParameters": [
-        "trigger=blockBreak",
-        "affectedSet=allBlocks",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "block break -> global invisibility state"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 17,
-      "title": "Minecraft But Armor Durability is 1",
-      "description": "A game mode challenge where Armor Durability is 1. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Game Mode Challenge",
-      "mechanics": [
-        "Breaking a block damages both the player and nearby mobs"
-      ],
-      "configurableParameters": [
-        "damagePerBlock",
-        "affected=playerAndMobs",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "block break -> shared damage event"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 18,
-      "title": "Minecraft But No Food",
-      "description": "A modifier challenge where No Food. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Modifier Challenge",
-      "mechanics": [
-        "World generates with randomly assigned biomes across an infinite map",
-        "Beat Minecraft in an infinite world with randomized biomes",
-        "Complete Minecraft / defeat the Ender Dragon under the modified rules"
-      ],
-      "configurableParameters": [
-        "biomePool",
-        "biomePatchSize",
-        "goal=defeatEnderDragon",
-        "ruleSet",
-        "worldSeed"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "chunk generation -> random biome assignment",
-        "random terrain -> navigation challenge",
-        "modified rule -> progression to End"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 19,
-      "title": "Minecraft But Mobs Spawn Everywhere",
-      "description": "A rule change challenge where Mobs Spawn Everywhere. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Rule Change Challenge",
-      "mechanics": [
-        "Each broken block permanently increases the render distance"
-      ],
-      "configurableParameters": [
-        "renderDistanceIncrement",
-        "trigger=blockBreak",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "block break -> view distance increase"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 20,
-      "title": "Minecraft But You're Tiny",
-      "description": "A extreme survival where You're Tiny. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Extreme Survival",
-      "mechanics": [
-        "World generates as floating islands instead of continuous terrain"
-      ],
-      "configurableParameters": [
-        "islandDensity",
-        "voidEnabled=true",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "world gen -> separated floating landmasses"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 21,
-      "title": "Minecraft But Villagers Attack",
-      "description": "A minecraft challenge where Villagers Attack. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft Challenge",
-      "mechanics": [
-        "Eating a mob grants the player that mob's ability"
-      ],
-      "configurableParameters": [
-        "abilitySource=mobType",
-        "consumption=mob",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "eat mob -> unlock mob-specific power"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 22,
-      "title": "Minecraft But Everything is Explosive",
-      "description": "A minecraft but series where Everything is Explosive. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft But Series",
-      "mechanics": [
-        "Every block placement results in a randomly chosen block"
-      ],
-      "configurableParameters": [
-        "blockPool",
-        "trigger=blockPlace",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "place input -> randomized output block"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 23,
-      "title": "Minecraft But No Torches",
-      "description": "A survival challenge where No Torches. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Survival Challenge",
-      "mechanics": [
-        "Breaking or interacting with a block spawns a progressively stronger mob"
-      ],
-      "configurableParameters": [
-        "strengthScaling",
-        "spawnTrigger=block",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "block interaction -> mob spawn",
-        "spawn count -> escalating difficulty"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 24,
-      "title": "Minecraft But You're Always Blind",
-      "description": "A hardcore challenge where You're Always Blind. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Hardcore Challenge",
-      "mechanics": [
-        "Every 60 seconds the global simulation speed changes randomly",
-        "Speed varies between extreme slow motion and extreme fast forward",
-        "Taking damage changes the global world speed"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "minSpeed=0.2x",
-        "maxSpeed=20x",
-        "speedChangePerHit",
-        "speedRange",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "high",
-      "interactions": [
-        "timer tick -> new global tick-rate",
-        "tick-rate -> movement, gravity and mob AI speed",
-        "player damage -> tick-rate change"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 25,
-      "title": "Minecraft But Mobs Drop Loot Tables",
-      "description": "A randomized challenge where Mobs Drop Loot Tables. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Randomized Challenge",
-      "mechanics": [
-        "Every 60 seconds one mob is permanently deleted from the world"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "deletionsPerTick=1",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "timer tick -> random mob removal"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 26,
-      "title": "Minecraft But Random Biome Every Minute",
-      "description": "A mutation challenge where Random Biome Every Minute. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Mutation Challenge",
-      "mechanics": [
-        "Each achievement/advancement teleports the player to a random generated structure",
-        "Every achievement/advancement teleports the player"
-      ],
-      "configurableParameters": [
-        "trigger=advancement",
-        "structurePool",
-        "teleportRange=random",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "advancement unlock -> teleport to structure",
-        "advancement -> relocation"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 27,
-      "title": "Minecraft But You're on Fire",
-      "description": "A game mode challenge where You're on Fire. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Game Mode Challenge",
-      "mechanics": [
-        "Breaking a block teleports the player to a random location"
-      ],
-      "configurableParameters": [
-        "trigger=blockBreak",
-        "teleportRange=unbounded",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "block break -> random relocation"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 28,
-      "title": "Minecraft But No PvP",
-      "description": "A modifier challenge where No PvP. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Modifier Challenge",
-      "mechanics": [
-        "All blocks begin invisible until interacted with"
-      ],
-      "configurableParameters": [
-        "visibilityState=hidden",
-        "revealTrigger=interaction",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "proximity/interaction -> block reveal"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 29,
-      "title": "Minecraft But Mobs Have Guns",
-      "description": "A rule change challenge where Mobs Have Guns. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Rule Change Challenge",
-      "mechanics": [
-        "Every crafted item explodes 10 seconds after crafting"
-      ],
-      "configurableParameters": [
-        "fuseSeconds=10",
-        "trigger=craft",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "craft -> countdown -> explosion"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 30,
-      "title": "Minecraft But Blocks are Random Blocks",
-      "description": "A extreme survival where Blocks are Random Blocks. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Extreme Survival",
-      "mechanics": [
-        "Every 60 seconds all mobs receive a random item",
-        "Mobs can wield player-type items against the player",
-        "All mobs are equipped with items normally usable only by players"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "itemPool",
-        "recipient=allMobs",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "high",
-      "interactions": [
-        "timer tick -> random item assigned to each mob",
-        "armed mob -> direct threat to player",
-        "mob equip -> item-based mob abilities"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 31,
-      "title": "Minecraft But You're Slow",
-      "description": "A minecraft challenge where You're Slow. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft Challenge",
-      "mechanics": [
-        "Every 30 seconds one biome is permanently removed from the world"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=30",
-        "biomesRemovedPerTick=1",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "timer tick -> biome deletion"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 32,
-      "title": "Minecraft But Mobs are Invisible",
-      "description": "A minecraft but series where Mobs are Invisible. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft But Series",
-      "mechanics": [
-        "The world is generated entirely out of glass"
-      ],
-      "configurableParameters": [
-        "blockOverride=glass",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "world gen -> fragile transparent terrain"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 33,
-      "title": "Minecraft But You Sink in Water",
-      "description": "A survival challenge where You Sink in Water. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Survival Challenge",
-      "mechanics": [
-        "Every 60 seconds every mob of a randomly chosen type teleports to the player"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "selection=oneMobType",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "timer tick -> mass mob teleport"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 34,
-      "title": "Minecraft But Every Block Breaks Nearby Blocks",
-      "description": "A hardcore challenge where Every Block Breaks Nearby Blocks. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Hardcore Challenge",
-      "mechanics": [
-        "Breaking one block rewrites the entire chunk it belongs to"
-      ],
-      "configurableParameters": [
-        "affectedArea=chunk",
-        "trigger=blockBreak",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "block break -> chunk-wide world change"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 35,
-      "title": "Minecraft But Mobs are Friendly",
-      "description": "A randomized challenge where Mobs are Friendly. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Randomized Challenge",
-      "mechanics": [
-        "Breaking a block spawns a golem"
-      ],
-      "configurableParameters": [
-        "golemType",
-        "trigger=blockBreak",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "block removed -> golem summoned"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 36,
-      "title": "Minecraft But You're Huge",
-      "description": "A mutation challenge where You're Huge. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Mutation Challenge",
-      "mechanics": [
-        "Every 60 seconds the entire world changes to a new biome"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "biomePool",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "timer tick -> full-world biome swap"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 37,
-      "title": "Minecraft But Nothing Spawns",
-      "description": "A game mode challenge where Nothing Spawns. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Game Mode Challenge",
-      "mechanics": [
-        "Mobs periodically or on-kill swap to different mob types"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "swapTrigger=kill/timer",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "trigger -> mob type substitution"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 38,
-      "title": "Minecraft But You Float",
-      "description": "A modifier challenge where You Float. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Modifier Challenge",
-      "mechanics": [
-        "All mobs are given flight capability"
-      ],
-      "configurableParameters": [
-        "flightEnabledFor=allMobs",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "mob spawn -> aerial movement"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 39,
-      "title": "Minecraft But Mobs Drop Exp",
-      "description": "A rule change challenge where Mobs Drop Exp. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Rule Change Challenge",
-      "mechanics": [
-        "Random junk items are periodically inserted into the player inventory"
-      ],
-      "configurableParameters": [
-        "insertInterval",
-        "junkItemPool",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "timer tick -> inventory clutter"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 40,
-      "title": "Minecraft But Every Item is Golden",
-      "description": "A extreme survival where Every Item is Golden. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Extreme Survival",
-      "mechanics": [
-        "The player is duplicated into 100 clones"
-      ],
-      "configurableParameters": [
-        "cloneCount=100",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "player -> many concurrent clones"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 41,
-      "title": "Minecraft But You're Always Hungry",
-      "description": "A minecraft challenge where You're Always Hungry. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft Challenge",
-      "mechanics": [
-        "Breaking a block spawns a golem"
-      ],
-      "configurableParameters": [
-        "golemType",
-        "trigger=blockBreak",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "block removed -> golem summoned"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 42,
-      "title": "Minecraft But No Ender Chests",
-      "description": "A minecraft but series where No Ender Chests. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft But Series",
-      "mechanics": [
-        "Every achievement/advancement teleports the player"
-      ],
-      "configurableParameters": [
-        "trigger=advancement",
-        "teleportRange=random",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "advancement -> relocation"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 43,
-      "title": "Minecraft But Mobs Replace Blocks",
-      "description": "A survival challenge where Mobs Replace Blocks. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Survival Challenge",
-      "mechanics": [
-        "Mobs split into smaller copies when hit or killed"
-      ],
-      "configurableParameters": [
-        "splitCount",
-        "splitTrigger=hitOrKill",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "mob damage -> copies spawned"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 44,
-      "title": "Minecraft But You're Invisible",
-      "description": "A hardcore challenge where You're Invisible. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Hardcore Challenge",
-      "mechanics": [
-        "Every 60 seconds a random block or entity is permanently deleted"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "deletionScope=blockOrEntity",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "timer tick -> irreversible deletion"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 45,
-      "title": "Minecraft But Every Block is Obsidian",
-      "description": "A randomized challenge where Every Block is Obsidian. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Randomized Challenge",
-      "mechanics": [
-        "Player uses vampire mechanics such as draining others to survive"
-      ],
-      "configurableParameters": [
-        "bloodResource",
-        "biteTarget=mobs",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "bite -> health/blood transfer"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 46,
-      "title": "Minecraft But Mobs are Tiny",
-      "description": "A mutation challenge where Mobs are Tiny. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Mutation Challenge",
-      "mechanics": [
-        "Any broken block has a chance to be TNT"
-      ],
-      "configurableParameters": [
-        "explosionProbability",
-        "trigger=blockBreak",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "block break -> possible explosion"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 47,
-      "title": "Minecraft But You're Always Jumping",
-      "description": "A game mode challenge where You're Always Jumping. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Game Mode Challenge",
-      "mechanics": [
-        "Mobs play a tag-like game where the \"it\" mob carries TNT"
-      ],
-      "configurableParameters": [
-        "tagDuration",
-        "carrierCount",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "tag transfer -> explosion risk"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 48,
-      "title": "Minecraft But No Beds",
-      "description": "A modifier challenge where No Beds. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Modifier Challenge",
-      "mechanics": [
-        "Each advancement increases the physical size of blocks"
-      ],
-      "configurableParameters": [
-        "scalePerAdvancement",
-        "trigger=advancement",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "advancement -> world scale change"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 49,
-      "title": "Minecraft But Mobs are Giants",
-      "description": "A rule change challenge where Mobs are Giants. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Rule Change Challenge",
-      "mechanics": [
-        "Breaking a block spawns silverfish"
-      ],
-      "configurableParameters": [
-        "silverfishCount",
-        "trigger=blockBreak",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "block break -> pest swarm"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 50,
-      "title": "Minecraft But You're Made of Blocks",
-      "description": "A extreme survival where You're Made of Blocks. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Extreme Survival",
-      "mechanics": [
-        "Every 60 seconds the player transforms into a random mob"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "mobPool",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "timer tick -> player morph"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 51,
-      "title": "Minecraft But Every Block is Glass",
-      "description": "A minecraft challenge where Every Block is Glass. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft Challenge",
-      "mechanics": [
-        "Villagers/mobs can be captured and assigned player-like tasks",
-        "Forced workers chop, mine, farm, smelt, craft and build autonomously"
-      ],
-      "configurableParameters": [
-        "workerCount",
-        "taskQueue",
-        "targetResource",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "assign task -> worker performs it",
-        "gathered resources -> automates player progression"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 52,
-      "title": "Minecraft But Mobs are Zombies",
-      "description": "A minecraft but series where Mobs are Zombies. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft But Series",
-      "mechanics": [
-        "Every block must be obtained through a gambling mechanic"
-      ],
-      "configurableParameters": [
-        "gambleOdds",
-        "rewardTable",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "gamble attempt -> block reward or loss"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 53,
-      "title": "Minecraft But You're a Villager",
-      "description": "A survival challenge where You're a Villager. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Survival Challenge",
-      "mechanics": [
-        "Every 60 seconds a new mob type begins hunting the player"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "hunterPool",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "timer tick -> new hunter spawned"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 54,
-      "title": "Minecraft But No Mineshafts",
-      "description": "A hardcore challenge where No Mineshafts. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Hardcore Challenge",
-      "mechanics": [
-        "Mobs split into smaller copies when hit or killed"
-      ],
-      "configurableParameters": [
-        "splitCount",
-        "splitTrigger=hitOrKill",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "mob damage -> copies spawned"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 55,
-      "title": "Minecraft But Mobs are Smart",
-      "description": "A randomized challenge where Mobs are Smart. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Randomized Challenge",
-      "mechanics": [
-        "Mobs are hidden until the player reveals them"
-      ],
-      "configurableParameters": [
-        "revealMethod",
-        "hiddenState=true",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "reveal action -> mob becomes visible"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 56,
-      "title": "Minecraft But You're a Ghost",
-      "description": "A mutation challenge where You're a Ghost. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Mutation Challenge",
-      "mechanics": [
-        "The world moves ten times faster whenever the player looks away"
-      ],
-      "configurableParameters": [
-        "speedMultiplier=10",
-        "trigger=cameraAway",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "camera direction -> global speed switch"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 57,
-      "title": "Minecraft But Every Block is Spongy",
-      "description": "A game mode challenge where Every Block is Spongy. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Game Mode Challenge",
-      "mechanics": [
-        "Breaking one block changes every other block"
-      ],
-      "configurableParameters": [
-        "affectedSet=allBlocks",
-        "trigger=blockBreak",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "single break -> global block transformation"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 58,
-      "title": "Minecraft But Mobs are Skeletons",
-      "description": "A modifier challenge where Mobs are Skeletons. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Modifier Challenge",
-      "mechanics": [
-        "Walking is disabled; movement happens only via teleportation"
-      ],
-      "configurableParameters": [
-        "movementMode=teleportOnly",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "move input -> teleport destination"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 59,
-      "title": "Minecraft But You're a Spider",
-      "description": "A rule change challenge where You're a Spider. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Rule Change Challenge",
-      "mechanics": [
-        "Every mob spawns with a randomized movement speed"
-      ],
-      "configurableParameters": [
-        "speedMin",
-        "speedMax",
-        "randomizeOnSpawn=true",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "mob spawn -> random speed assignment"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 60,
-      "title": "Minecraft But No End",
-      "description": "A extreme survival where No End. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Extreme Survival",
-      "mechanics": [
-        "Crafting an item teleports the player to a random location"
-      ],
-      "configurableParameters": [
-        "trigger=craft",
-        "teleportRange=random",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "craft -> relocation"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 61,
-      "title": "Minecraft But Mobs are Witches",
-      "description": "A minecraft challenge where Mobs are Witches. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft Challenge",
-      "mechanics": [
-        "Villagers/mobs can be captured and assigned player-like tasks",
-        "Forced workers chop, mine, farm, smelt, craft and build autonomously"
-      ],
-      "configurableParameters": [
-        "workerCount",
-        "taskQueue",
-        "targetResource",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "assign task -> worker performs it",
-        "gathered resources -> automates player progression"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 62,
-      "title": "Minecraft But You're a Creeper",
-      "description": "A minecraft but series where You're a Creeper. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft But Series",
-      "mechanics": [
-        "Tools are crafted at massively enlarged scale"
-      ],
-      "configurableParameters": [
-        "toolScaleFactor",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "crafting -> oversized tool"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 63,
-      "title": "Minecraft But Every Block is Slime",
-      "description": "A survival challenge where Every Block is Slime. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Survival Challenge",
-      "mechanics": [
-        "Each mob killed makes the remaining mobs stronger"
-      ],
-      "configurableParameters": [
-        "strengthBuffPerKill",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "mob kill -> global mob buff"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 64,
-      "title": "Minecraft But Mobs are Endermen",
-      "description": "A hardcore challenge where Mobs are Endermen. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Hardcore Challenge",
-      "mechanics": [
-        "All biomes are generated at a drastically reduced size"
-      ],
-      "configurableParameters": [
-        "biomePatchSize=small",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "world gen -> micro-biomes"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 65,
-      "title": "Minecraft But You're a Phantom",
-      "description": "A randomized challenge where You're a Phantom. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Randomized Challenge",
-      "mechanics": [
-        "Tools crafted by the player are also given to mobs"
-      ],
-      "configurableParameters": [
-        "trigger=craft",
-        "recipient=mobs",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "player craft -> mob equipment"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 66,
-      "title": "Minecraft But No Nether",
-      "description": "A mutation challenge where No Nether. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Mutation Challenge",
-      "mechanics": [
-        "The player grows in size by eating"
-      ],
-      "configurableParameters": [
-        "growthPerFood",
-        "playerScale",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "eating -> player size increase"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 67,
-      "title": "Minecraft But Mobs are Piglins",
-      "description": "A game mode challenge where Mobs are Piglins. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Game Mode Challenge",
-      "mechanics": [
-        "Each killed mob revives as a pet that joins the player's army"
-      ],
-      "configurableParameters": [
-        "petOnKill=true",
-        "armySize",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "mob kill -> converts to ally"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 68,
-      "title": "Minecraft But You're a Zombie",
-      "description": "A modifier challenge where You're a Zombie. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Modifier Challenge",
-      "mechanics": [
-        "Each mob behaves as a randomly different mob type"
-      ],
-      "configurableParameters": [
-        "behaviorPool",
-        "randomizeOnSpawn=true",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "mob spawn -> swapped AI behaviour"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 69,
-      "title": "Minecraft But Every Block is Moss",
-      "description": "A rule change challenge where Every Block is Moss. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Rule Change Challenge",
-      "mechanics": [
-        "Mobs are disguised as different mob types"
-      ],
-      "configurableParameters": [
-        "disguisePool",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "visual appearance != actual mob type"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 70,
-      "title": "Minecraft But Mobs are Iron Golems",
-      "description": "A extreme survival where Mobs are Iron Golems. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Extreme Survival",
-      "mechanics": [
-        "Overworld and Nether dimensions are swapped"
-      ],
-      "configurableParameters": [
-        "dimensionMapping=swapped",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "portal travel -> inverted dimension"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 71,
-      "title": "Minecraft But You're a Skeleton",
-      "description": "A minecraft challenge where You're a Skeleton. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft Challenge",
-      "mechanics": [
-        "Killing any mob makes every mob hostile toward the player"
-      ],
-      "configurableParameters": [
-        "trigger=mobKill",
-        "aggression=allMobs",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "kill -> global aggro"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 72,
-      "title": "Minecraft But No Overworld",
-      "description": "A minecraft but series where No Overworld. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft But Series",
-      "mechanics": [
-        "Every mob spawns with a randomized movement speed"
-      ],
-      "configurableParameters": [
-        "speedMin",
-        "speedMax",
-        "randomizeOnSpawn=true",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "mob spawn -> random speed assignment"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 73,
-      "title": "Minecraft But Mobs are Spawners",
-      "description": "A survival challenge where Mobs are Spawners. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Survival Challenge",
-      "mechanics": [
-        "Every 60 seconds the player must feed a Warden"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "feedTarget=warden",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "timer -> feeding requirement",
-        "failure -> warden aggression"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 74,
-      "title": "Minecraft But You're a Witch",
-      "description": "A hardcore challenge where You're a Witch. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Hardcore Challenge",
-      "mechanics": [
-        "Taking damage drops random items for the player"
-      ],
-      "configurableParameters": [
-        "trigger=damage",
-        "lootTable",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "damage -> random item grant"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 75,
-      "title": "Minecraft But Every Block is Clay",
-      "description": "A randomized challenge where Every Block is Clay. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Randomized Challenge",
-      "mechanics": [
-        "Core Minecraft rules are inverted",
-        "Complete Minecraft / defeat the Ender Dragon under the modified rules"
-      ],
-      "configurableParameters": [
-        "invertedRuleSet",
-        "ruleCount",
-        "goal=defeatEnderDragon",
-        "ruleSet",
-        "worldSeed"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "normal action -> opposite outcome",
-        "modified rule -> progression to End"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 76,
-      "title": "Minecraft But Mobs are Magma Cubes",
-      "description": "A mutation challenge where Mobs are Magma Cubes. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Mutation Challenge",
-      "mechanics": [
-        "Each killed mob revives as a pet that joins the player's army"
-      ],
-      "configurableParameters": [
-        "petOnKill=true",
-        "armySize",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "mob kill -> converts to ally"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 77,
-      "title": "Minecraft But You're a Enderman",
-      "description": "A game mode challenge where You're a Enderman. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Game Mode Challenge",
-      "mechanics": [
-        "Movement consumes XP as a resource"
-      ],
-      "configurableParameters": [
-        "xpCostPerBlock",
-        "movementMode=costGated",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "move input -> XP deduction"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 78,
-      "title": "Minecraft But No Ocean",
-      "description": "A modifier challenge where No Ocean. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Modifier Challenge",
-      "mechanics": [
-        "Mobs periodically or on-kill swap to different mob types"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=60",
-        "swapTrigger=kill/timer",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "trigger -> mob type substitution"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 79,
-      "title": "Minecraft But Mobs are Snow Golems",
-      "description": "A rule change challenge where Mobs are Snow Golems. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Rule Change Challenge",
-      "mechanics": [
-        "Every hit dealt to a mob also damages the player"
-      ],
-      "configurableParameters": [
-        "reflectionRatio=1",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "attack -> self-damage"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 80,
-      "title": "Minecraft But You're a Slime",
-      "description": "A extreme survival where You're a Slime. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Extreme Survival",
-      "mechanics": [
-        "Textures must be unlocked progressively before they render"
-      ],
-      "configurableParameters": [
-        "unlockCondition",
-        "textureCount",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "progression step -> texture unlocked"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 81,
-      "title": "Minecraft But Every Block is Sand",
-      "description": "A minecraft challenge where Every Block is Sand. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft Challenge",
-      "mechanics": [
-        "Any mob can be sheared for resources"
-      ],
-      "configurableParameters": [
-        "shearable=allMobs",
-        "drops",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "shear action -> resource drop"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 82,
-      "title": "Minecraft But Mobs are Blazes",
-      "description": "A minecraft but series where Mobs are Blazes. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft But Series",
-      "mechanics": [
-        "The player's dogs function as their health/hearts"
-      ],
-      "configurableParameters": [
-        "dogCount=heartCount",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "dog loss -> player health loss"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 83,
-      "title": "Minecraft But You're a Glow Squid",
-      "description": "A survival challenge where You're a Glow Squid. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Survival Challenge",
-      "mechanics": [
-        "Every killed mob is replaced by two new random mobs"
-      ],
-      "configurableParameters": [
-        "spawnPerKill=2",
-        "mobPool=random",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "kill -> 2 mob spawns"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 84,
-      "title": "Minecraft But No Mountains",
-      "description": "A hardcore challenge where No Mountains. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Hardcore Challenge",
-      "mechanics": [
-        "Player health decays every 5 seconds"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=5",
-        "healthPerTick",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "timer tick -> health loss"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 85,
-      "title": "Minecraft But Mobs are Wardens",
-      "description": "A randomized challenge where Mobs are Wardens. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Randomized Challenge",
-      "mechanics": [
-        "Every 30 seconds a new arbitrary rule/law is imposed"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=30",
-        "lawPool",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "timer tick -> new restriction"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 86,
-      "title": "Minecraft But You're a Fox",
-      "description": "A mutation challenge where You're a Fox. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Mutation Challenge",
-      "mechanics": [
-        "Core Minecraft rules are inverted"
-      ],
-      "configurableParameters": [
-        "invertedRuleSet",
-        "ruleCount",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "normal action -> opposite outcome"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 87,
-      "title": "Minecraft But Every Block is Podzol",
-      "description": "A game mode challenge where Every Block is Podzol. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Game Mode Challenge",
-      "mechanics": [
-        "Breaking a block converts an entire chunk to bedrock"
-      ],
-      "configurableParameters": [
-        "affectedArea=chunk",
-        "blockOverride=bedrock",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "block break -> chunk-wide bedrock"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 88,
-      "title": "Minecraft But Mobs are Axolotls",
-      "description": "A modifier challenge where Mobs are Axolotls. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Modifier Challenge",
-      "mechanics": [
-        "Crafted items disappear 5 seconds after crafting"
-      ],
-      "configurableParameters": [
-        "ttlSeconds=5",
-        "trigger=craft",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "craft -> timed item deletion"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 89,
-      "title": "Minecraft But You're a Camel",
-      "description": "A rule change challenge where You're a Camel. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Rule Change Challenge",
-      "mechanics": [
-        "Fifty percent of all transactions are taxed away"
-      ],
-      "configurableParameters": [
-        "taxRate=0.5",
-        "trigger=transaction",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "item sale -> 50% loss"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 90,
-      "title": "Minecraft But No Forests",
-      "description": "A extreme survival where No Forests. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Extreme Survival",
-      "mechanics": [
-        "Each craft costs more resources than the last"
-      ],
-      "configurableParameters": [
-        "costMultiplier",
-        "trigger=craft",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "craft count -> rising cost"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 91,
-      "title": "Minecraft But Mobs are Allays",
-      "description": "A minecraft challenge where Mobs are Allays. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft Challenge",
-      "mechanics": [
-        "Killing a mob replaces the player's maximum health with that mob's health",
-        "Complete Minecraft / defeat the Ender Dragon under the modified rules"
-      ],
-      "configurableParameters": [
-        "healthSource=mobType",
-        "trigger=mobKill",
-        "goal=defeatEnderDragon",
-        "ruleSet",
-        "worldSeed"
-      ],
-      "complexity": "medium",
-      "interactions": [
-        "mob kill -> max health swap",
-        "modified rule -> progression to End"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 92,
-      "title": "Minecraft But You're a Goat",
-      "description": "A minecraft but series where You're a Goat. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Minecraft But Series",
-      "mechanics": [
-        "Killing mobs earns currency"
-      ],
-      "configurableParameters": [
-        "rewardPerKill",
-        "currencyItem",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "mob kill -> payout"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 93,
-      "title": "Minecraft But Every Block is Mycelium",
-      "description": "A survival challenge where Every Block is Mycelium. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Survival Challenge",
-      "mechanics": [
-        "Tool types and functions are shuffled"
-      ],
-      "configurableParameters": [
-        "toolMapping=shuffled",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "tool use -> unexpected result"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 94,
-      "title": "Minecraft But Mobs are Frogs",
-      "description": "A hardcore challenge where Mobs are Frogs. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Hardcore Challenge",
-      "mechanics": [
-        "Breaking one block deletes every block"
-      ],
-      "configurableParameters": [
-        "affectedSet=allBlocks",
-        "trigger=blockBreak",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "single break -> world-wide deletion"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 95,
-      "title": "Minecraft But You're a Mooshroom",
-      "description": "A randomized challenge where You're a Mooshroom. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Randomized Challenge",
-      "mechanics": [
-        "Every killed mob is replaced by two new random mobs"
-      ],
-      "configurableParameters": [
-        "spawnPerKill=2",
-        "mobPool=random",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "kill -> 2 mob spawns"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 96,
-      "title": "Minecraft But No Deserts",
-      "description": "A mutation challenge where No Deserts. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Mutation Challenge",
-      "mechanics": [
-        "Textures are stripped from blocks every second"
-      ],
-      "configurableParameters": [
-        "intervalSeconds=1",
-        "affected=allBlocks",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "timer tick -> texture removal"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 97,
-      "title": "Minecraft But Mobs are Guardians",
-      "description": "A game mode challenge where Mobs are Guardians. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Game Mode Challenge",
-      "mechanics": [
-        "The player is leashed to a mob and constrained by its movement"
-      ],
-      "configurableParameters": [
-        "leashRange",
-        "anchorMob",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "mob movement -> player dragged along"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 98,
-      "title": "Minecraft But You're a Dolphin",
-      "description": "A modifier challenge where You're a Dolphin. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Modifier Challenge",
-      "mechanics": [
-        "Each block can be broken only one time"
-      ],
-      "configurableParameters": [
-        "breakLimit=1",
-        "scope=perBlock",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "block broken -> permanently unbreakable"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 99,
-      "title": "Minecraft But Every Block is Mangrove",
-      "description": "A rule change challenge where Every Block is Mangrove. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Rule Change Challenge",
-      "mechanics": [
-        "Complete Minecraft / defeat the Ender Dragon under the modified rules"
-      ],
-      "configurableParameters": [
-        "goal=defeatEnderDragon",
-        "ruleSet",
-        "worldSeed"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "modified rule -> progression to End"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    },
-    {
-      "rank": 100,
-      "title": "Minecraft But Mobs are Striders",
-      "description": "A extreme survival where Mobs are Striders. Based on popular Minecraft short-form challenge concepts.",
-      "genre": "Extreme Survival",
-      "mechanics": [
-        "Killing a mob swaps the player's and mob's health values"
-      ],
-      "configurableParameters": [
-        "trigger=mobKill",
-        "swap=health",
-        "worldSeed",
-        "ruleSet"
-      ],
-      "complexity": "low",
-      "interactions": [
-        "mob kill -> health exchange"
-      ],
-      "notes": "Generic Minecraft challenge concept inspired by popular short-form content trends. Gameplay mechanics inferred from common challenge archetypes."
-    }
-  ]
-}
+[
+  {
+    "id": "minecraft-but-gravity-is-reversed",
+    "displayName": "Minecraft But Gravity is Reversed",
+    "description": "A minecraft challenge where Gravity is Reversed. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Crossbreed two different mob species into hybrid offspring",
+      "Hybrid offspring inherit appearance, strengths and abilities of both parents",
+      "Captured mobs are bred at scale to assemble an army"
+    ],
+    "configurableParameters": [
+      "parentSpeciesA",
+      "parentSpeciesB",
+      "inheritanceRules",
+      "armySize",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "select two parent mobs -> hybrid offspring",
+      "hybrid abilities -> combat and utility tasks",
+      "army assembly -> large-scale world domination"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-mob-is-hostile",
+    "displayName": "Minecraft But Every Mob is Hostile",
+    "description": "A minecraft but series where Every Mob is Hostile. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft But Series",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Crossbreed two different mob species into hybrid offspring",
+      "Hybrid offspring inherit appearance, strengths and abilities of both parents",
+      "Captured mobs are bred at scale to assemble an army"
+    ],
+    "configurableParameters": [
+      "parentSpeciesA",
+      "parentSpeciesB",
+      "inheritanceRules",
+      "armySize",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "select two parent mobs -> hybrid offspring",
+      "hybrid abilities -> combat and utility tasks",
+      "army assembly -> large-scale world domination"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-can-t-craft",
+    "displayName": "Minecraft But You Can't Craft",
+    "description": "A survival challenge where You Can't Craft. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Survival Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 60 seconds all mobs receive a random item",
+      "Mobs can wield player-type items against the player"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "itemPool",
+      "recipient=allMobs",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> random item assigned to each mob",
+      "armed mob -> direct threat to player"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-blocks-break-instantly",
+    "displayName": "Minecraft But Blocks Break Instantly",
+    "description": "A hardcore challenge where Blocks Break Instantly. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Hardcore Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 60 seconds a random body part is permanently removed",
+      "Each missing body part applies a distinct penalty to movement, mining or combat"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "bodyPartsPerEvent=1",
+      "penaltyType=perPart",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> body part removed",
+      "lost limb -> progressive mobility/mining debuff"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-drop-diamonds",
+    "displayName": "Minecraft But Mobs Drop Diamonds",
+    "description": "A randomized challenge where Mobs Drop Diamonds. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Randomized Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Breaking a block requires correctly pronouncing its name in a random foreign language",
+      "A wrong pronunciation permanently costs a heart"
+    ],
+    "configurableParameters": [
+      "languagePool",
+      "penaltyHearts=1",
+      "gate=pronunciation",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "attempt to mine -> pronunciation prompt",
+      "wrong answer -> heart loss"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-always-glowing",
+    "displayName": "Minecraft But You're Always Glowing",
+    "description": "A mutation challenge where You're Always Glowing. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Mutation Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Killing a mob teleports the player to another mob of the same type elsewhere in the world"
+    ],
+    "configurableParameters": [
+      "teleportTarget=sameMobType",
+      "teleportDistance=unbounded",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob kill -> location swap to another instance of that mob"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-block-is-bedrock",
+    "displayName": "Minecraft But Every Block is Bedrock",
+    "description": "A game mode challenge where Every Block is Bedrock. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Game Mode Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "World generation is replaced everywhere by the Deep Dark biome",
+      "Wardens can spawn across the whole map"
+    ],
+    "configurableParameters": [
+      "biomeOverride=deep_dark",
+      "wardenSpawnEnabled=true",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "world gen -> sculk blocks everywhere",
+      "sculk noise -> Warden spawning"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-wear-armor",
+    "displayName": "Minecraft But Mobs Wear Armor",
+    "description": "A modifier challenge where Mobs Wear Armor. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Modifier Challenge",
+    "difficulty": "Hard",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 60 seconds the global simulation speed changes randomly",
+      "Speed varies between extreme slow motion and extreme fast forward",
+      "Taking damage changes the global world speed"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "minSpeed=0.2x",
+      "maxSpeed=20x",
+      "speedChangePerHit",
+      "speedRange",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> new global tick-rate",
+      "tick-rate -> movement, gravity and mob AI speed",
+      "player damage -> tick-rate change"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-skip-when-you-walk",
+    "displayName": "Minecraft But You Skip When You Walk",
+    "description": "A rule change challenge where You Skip When You Walk. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Rule Change Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every killed mob returns as a ghost that follows and haunts the player",
+      "Haunting intensity increases with total kills"
+    ],
+    "configurableParameters": [
+      "ghostSpawnOnKill=true",
+      "hauntIntensityScalesWithKills=true",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob kill -> ghost entity",
+      "ghost accumulation -> escalating pressure"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-kill-gives-random-effect",
+    "displayName": "Minecraft But Every Kill Gives Random Effect",
+    "description": "A extreme survival where Every Kill Gives Random Effect. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Extreme Survival",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Villagers/mobs can be captured and assigned player-like tasks",
+      "Forced workers chop, mine, farm, smelt, craft and build autonomously"
+    ],
+    "configurableParameters": [
+      "workerCount",
+      "taskQueue",
+      "targetResource",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "assign task -> worker performs it",
+      "gathered resources -> automates player progression"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-health-regeneration",
+    "displayName": "Minecraft But No Health Regeneration",
+    "description": "A minecraft challenge where No Health Regeneration. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Hundreds of villagers perform large-scale resource gathering and construction",
+      "Workers build a giant statue from rare blocks"
+    ],
+    "configurableParameters": [
+      "villagerCount=200",
+      "resourceTarget=35000",
+      "buildMaterial=gold/diamond/emerald/redstone/coal",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "villager labor -> rare-block stockpile",
+      "stockpile -> giant structure"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-chests-are-trapped",
+    "displayName": "Minecraft But Chests are Trapped",
+    "description": "A minecraft but series where Chests are Trapped. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft But Series",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Player starts in debt and must earn money to repay it",
+      "Selling collected items is the only repayment mechanism"
+    ],
+    "configurableParameters": [
+      "startingDebt",
+      "itemSellPrices",
+      "goal=debtFree",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "collect items -> sell -> debt reduction"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-water-hurts-you",
+    "displayName": "Minecraft But Water Hurts You",
+    "description": "A survival challenge where Water Hurts You. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Survival Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Picking up any item applies a random potion effect",
+      "Effects can be strongly beneficial or severely harmful"
+    ],
+    "configurableParameters": [
+      "effectPool",
+      "effectDuration",
+      "trigger=itemPickup",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "item pickup -> random status effect",
+      "effect -> buff or survival penalty"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-grow-bigger",
+    "displayName": "Minecraft But You Grow Bigger",
+    "description": "A hardcore challenge where You Grow Bigger. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Hardcore Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 30 seconds the player chooses which of two random keybinds is permanently removed",
+      "Controls progressively disappear"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=30",
+      "choicesPerEvent=2",
+      "removal=permanent",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> two-option choice",
+      "deleted keybind -> loss of that game action"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-replace-players",
+    "displayName": "Minecraft But Mobs Replace Players",
+    "description": "A randomized challenge where Mobs Replace Players. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Randomized Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every mob is armed with a gun",
+      "Normally passive mobs become hostile"
+    ],
+    "configurableParameters": [
+      "weaponType=gun",
+      "aggression=allMobs",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob spawn -> armed hostile",
+      "gunfire -> player damage"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-random-teleport-on-kill",
+    "displayName": "Minecraft But Random Teleport on Kill",
+    "description": "A mutation challenge where Random Teleport on Kill. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Mutation Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Breaking one block makes all other blocks invisible"
+    ],
+    "configurableParameters": [
+      "trigger=blockBreak",
+      "affectedSet=allBlocks",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "block break -> global invisibility state"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-armor-durability-is-1",
+    "displayName": "Minecraft But Armor Durability is 1",
+    "description": "A game mode challenge where Armor Durability is 1. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Game Mode Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Breaking a block damages both the player and nearby mobs"
+    ],
+    "configurableParameters": [
+      "damagePerBlock",
+      "affected=playerAndMobs",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "block break -> shared damage event"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-food",
+    "displayName": "Minecraft But No Food",
+    "description": "A modifier challenge where No Food. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Modifier Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "World generates with randomly assigned biomes across an infinite map",
+      "Beat Minecraft in an infinite world with randomized biomes",
+      "Complete Minecraft / defeat the Ender Dragon under the modified rules"
+    ],
+    "configurableParameters": [
+      "biomePool",
+      "biomePatchSize",
+      "goal=defeatEnderDragon",
+      "ruleSet",
+      "worldSeed"
+    ],
+    "interactions": [
+      "chunk generation -> random biome assignment",
+      "random terrain -> navigation challenge",
+      "modified rule -> progression to End"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-spawn-everywhere",
+    "displayName": "Minecraft But Mobs Spawn Everywhere",
+    "description": "A rule change challenge where Mobs Spawn Everywhere. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Rule Change Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Each broken block permanently increases the render distance"
+    ],
+    "configurableParameters": [
+      "renderDistanceIncrement",
+      "trigger=blockBreak",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "block break -> view distance increase"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-tiny",
+    "displayName": "Minecraft But You're Tiny",
+    "description": "A extreme survival where You're Tiny. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Extreme Survival",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "World generates as floating islands instead of continuous terrain"
+    ],
+    "configurableParameters": [
+      "islandDensity",
+      "voidEnabled=true",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "world gen -> separated floating landmasses"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-villagers-attack",
+    "displayName": "Minecraft But Villagers Attack",
+    "description": "A minecraft challenge where Villagers Attack. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Eating a mob grants the player that mob's ability"
+    ],
+    "configurableParameters": [
+      "abilitySource=mobType",
+      "consumption=mob",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "eat mob -> unlock mob-specific power"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-everything-is-explosive",
+    "displayName": "Minecraft But Everything is Explosive",
+    "description": "A minecraft but series where Everything is Explosive. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft But Series",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every block placement results in a randomly chosen block"
+    ],
+    "configurableParameters": [
+      "blockPool",
+      "trigger=blockPlace",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "place input -> randomized output block"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-torches",
+    "displayName": "Minecraft But No Torches",
+    "description": "A survival challenge where No Torches. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Survival Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Breaking or interacting with a block spawns a progressively stronger mob"
+    ],
+    "configurableParameters": [
+      "strengthScaling",
+      "spawnTrigger=block",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "block interaction -> mob spawn",
+      "spawn count -> escalating difficulty"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-always-blind",
+    "displayName": "Minecraft But You're Always Blind",
+    "description": "A hardcore challenge where You're Always Blind. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Hardcore Challenge",
+    "difficulty": "Hard",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 60 seconds the global simulation speed changes randomly",
+      "Speed varies between extreme slow motion and extreme fast forward",
+      "Taking damage changes the global world speed"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "minSpeed=0.2x",
+      "maxSpeed=20x",
+      "speedChangePerHit",
+      "speedRange",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> new global tick-rate",
+      "tick-rate -> movement, gravity and mob AI speed",
+      "player damage -> tick-rate change"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-drop-loot-tables",
+    "displayName": "Minecraft But Mobs Drop Loot Tables",
+    "description": "A randomized challenge where Mobs Drop Loot Tables. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Randomized Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 60 seconds one mob is permanently deleted from the world"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "deletionsPerTick=1",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> random mob removal"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-random-biome-every-minute",
+    "displayName": "Minecraft But Random Biome Every Minute",
+    "description": "A mutation challenge where Random Biome Every Minute. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Mutation Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Each achievement/advancement teleports the player to a random generated structure",
+      "Every achievement/advancement teleports the player"
+    ],
+    "configurableParameters": [
+      "trigger=advancement",
+      "structurePool",
+      "teleportRange=random",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "advancement unlock -> teleport to structure",
+      "advancement -> relocation"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-on-fire",
+    "displayName": "Minecraft But You're on Fire",
+    "description": "A game mode challenge where You're on Fire. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Game Mode Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Breaking a block teleports the player to a random location"
+    ],
+    "configurableParameters": [
+      "trigger=blockBreak",
+      "teleportRange=unbounded",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "block break -> random relocation"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-pvp",
+    "displayName": "Minecraft But No PvP",
+    "description": "A modifier challenge where No PvP. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Modifier Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "All blocks begin invisible until interacted with"
+    ],
+    "configurableParameters": [
+      "visibilityState=hidden",
+      "revealTrigger=interaction",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "proximity/interaction -> block reveal"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-have-guns",
+    "displayName": "Minecraft But Mobs Have Guns",
+    "description": "A rule change challenge where Mobs Have Guns. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Rule Change Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every crafted item explodes 10 seconds after crafting"
+    ],
+    "configurableParameters": [
+      "fuseSeconds=10",
+      "trigger=craft",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "craft -> countdown -> explosion"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-blocks-are-random-blocks",
+    "displayName": "Minecraft But Blocks are Random Blocks",
+    "description": "A extreme survival where Blocks are Random Blocks. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Extreme Survival",
+    "difficulty": "Hard",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 60 seconds all mobs receive a random item",
+      "Mobs can wield player-type items against the player",
+      "All mobs are equipped with items normally usable only by players"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "itemPool",
+      "recipient=allMobs",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> random item assigned to each mob",
+      "armed mob -> direct threat to player",
+      "mob equip -> item-based mob abilities"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-slow",
+    "displayName": "Minecraft But You're Slow",
+    "description": "A minecraft challenge where You're Slow. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 30 seconds one biome is permanently removed from the world"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=30",
+      "biomesRemovedPerTick=1",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> biome deletion"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-invisible",
+    "displayName": "Minecraft But Mobs are Invisible",
+    "description": "A minecraft but series where Mobs are Invisible. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft But Series",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "The world is generated entirely out of glass"
+    ],
+    "configurableParameters": [
+      "blockOverride=glass",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "world gen -> fragile transparent terrain"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-sink-in-water",
+    "displayName": "Minecraft But You Sink in Water",
+    "description": "A survival challenge where You Sink in Water. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Survival Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 60 seconds every mob of a randomly chosen type teleports to the player"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "selection=oneMobType",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> mass mob teleport"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-block-breaks-nearby-blocks",
+    "displayName": "Minecraft But Every Block Breaks Nearby Blocks",
+    "description": "A hardcore challenge where Every Block Breaks Nearby Blocks. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Hardcore Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Breaking one block rewrites the entire chunk it belongs to"
+    ],
+    "configurableParameters": [
+      "affectedArea=chunk",
+      "trigger=blockBreak",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "block break -> chunk-wide world change"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-friendly",
+    "displayName": "Minecraft But Mobs are Friendly",
+    "description": "A randomized challenge where Mobs are Friendly. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Randomized Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Breaking a block spawns a golem"
+    ],
+    "configurableParameters": [
+      "golemType",
+      "trigger=blockBreak",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "block removed -> golem summoned"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-huge",
+    "displayName": "Minecraft But You're Huge",
+    "description": "A mutation challenge where You're Huge. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Mutation Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 60 seconds the entire world changes to a new biome"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "biomePool",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> full-world biome swap"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-nothing-spawns",
+    "displayName": "Minecraft But Nothing Spawns",
+    "description": "A game mode challenge where Nothing Spawns. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Game Mode Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Mobs periodically or on-kill swap to different mob types"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "swapTrigger=kill/timer",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "trigger -> mob type substitution"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-float",
+    "displayName": "Minecraft But You Float",
+    "description": "A modifier challenge where You Float. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Modifier Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "All mobs are given flight capability"
+    ],
+    "configurableParameters": [
+      "flightEnabledFor=allMobs",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob spawn -> aerial movement"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-drop-exp",
+    "displayName": "Minecraft But Mobs Drop Exp",
+    "description": "A rule change challenge where Mobs Drop Exp. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Rule Change Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Random junk items are periodically inserted into the player inventory"
+    ],
+    "configurableParameters": [
+      "insertInterval",
+      "junkItemPool",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> inventory clutter"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-item-is-golden",
+    "displayName": "Minecraft But Every Item is Golden",
+    "description": "A extreme survival where Every Item is Golden. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Extreme Survival",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "The player is duplicated into 100 clones"
+    ],
+    "configurableParameters": [
+      "cloneCount=100",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "player -> many concurrent clones"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-always-hungry",
+    "displayName": "Minecraft But You're Always Hungry",
+    "description": "A minecraft challenge where You're Always Hungry. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Breaking a block spawns a golem"
+    ],
+    "configurableParameters": [
+      "golemType",
+      "trigger=blockBreak",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "block removed -> golem summoned"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-ender-chests",
+    "displayName": "Minecraft But No Ender Chests",
+    "description": "A minecraft but series where No Ender Chests. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft But Series",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every achievement/advancement teleports the player"
+    ],
+    "configurableParameters": [
+      "trigger=advancement",
+      "teleportRange=random",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "advancement -> relocation"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-replace-blocks",
+    "displayName": "Minecraft But Mobs Replace Blocks",
+    "description": "A survival challenge where Mobs Replace Blocks. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Survival Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Mobs split into smaller copies when hit or killed"
+    ],
+    "configurableParameters": [
+      "splitCount",
+      "splitTrigger=hitOrKill",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob damage -> copies spawned"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-invisible",
+    "displayName": "Minecraft But You're Invisible",
+    "description": "A hardcore challenge where You're Invisible. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Hardcore Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 60 seconds a random block or entity is permanently deleted"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "deletionScope=blockOrEntity",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> irreversible deletion"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-block-is-obsidian",
+    "displayName": "Minecraft But Every Block is Obsidian",
+    "description": "A randomized challenge where Every Block is Obsidian. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Randomized Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Player uses vampire mechanics such as draining others to survive"
+    ],
+    "configurableParameters": [
+      "bloodResource",
+      "biteTarget=mobs",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "bite -> health/blood transfer"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-tiny",
+    "displayName": "Minecraft But Mobs are Tiny",
+    "description": "A mutation challenge where Mobs are Tiny. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Mutation Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Any broken block has a chance to be TNT"
+    ],
+    "configurableParameters": [
+      "explosionProbability",
+      "trigger=blockBreak",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "block break -> possible explosion"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-always-jumping",
+    "displayName": "Minecraft But You're Always Jumping",
+    "description": "A game mode challenge where You're Always Jumping. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Game Mode Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Mobs play a tag-like game where the \"it\" mob carries TNT"
+    ],
+    "configurableParameters": [
+      "tagDuration",
+      "carrierCount",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "tag transfer -> explosion risk"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-beds",
+    "displayName": "Minecraft But No Beds",
+    "description": "A modifier challenge where No Beds. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Modifier Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Each advancement increases the physical size of blocks"
+    ],
+    "configurableParameters": [
+      "scalePerAdvancement",
+      "trigger=advancement",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "advancement -> world scale change"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-giants",
+    "displayName": "Minecraft But Mobs are Giants",
+    "description": "A rule change challenge where Mobs are Giants. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Rule Change Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Breaking a block spawns silverfish"
+    ],
+    "configurableParameters": [
+      "silverfishCount",
+      "trigger=blockBreak",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "block break -> pest swarm"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-made-of-blocks",
+    "displayName": "Minecraft But You're Made of Blocks",
+    "description": "A extreme survival where You're Made of Blocks. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Extreme Survival",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 60 seconds the player transforms into a random mob"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "mobPool",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> player morph"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-block-is-glass",
+    "displayName": "Minecraft But Every Block is Glass",
+    "description": "A minecraft challenge where Every Block is Glass. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Villagers/mobs can be captured and assigned player-like tasks",
+      "Forced workers chop, mine, farm, smelt, craft and build autonomously"
+    ],
+    "configurableParameters": [
+      "workerCount",
+      "taskQueue",
+      "targetResource",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "assign task -> worker performs it",
+      "gathered resources -> automates player progression"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-zombies",
+    "displayName": "Minecraft But Mobs are Zombies",
+    "description": "A minecraft but series where Mobs are Zombies. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft But Series",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every block must be obtained through a gambling mechanic"
+    ],
+    "configurableParameters": [
+      "gambleOdds",
+      "rewardTable",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "gamble attempt -> block reward or loss"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-villager",
+    "displayName": "Minecraft But You're a Villager",
+    "description": "A survival challenge where You're a Villager. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Survival Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 60 seconds a new mob type begins hunting the player"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "hunterPool",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> new hunter spawned"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-mineshafts",
+    "displayName": "Minecraft But No Mineshafts",
+    "description": "A hardcore challenge where No Mineshafts. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Hardcore Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Mobs split into smaller copies when hit or killed"
+    ],
+    "configurableParameters": [
+      "splitCount",
+      "splitTrigger=hitOrKill",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob damage -> copies spawned"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-smart",
+    "displayName": "Minecraft But Mobs are Smart",
+    "description": "A randomized challenge where Mobs are Smart. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Randomized Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Mobs are hidden until the player reveals them"
+    ],
+    "configurableParameters": [
+      "revealMethod",
+      "hiddenState=true",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "reveal action -> mob becomes visible"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-ghost",
+    "displayName": "Minecraft But You're a Ghost",
+    "description": "A mutation challenge where You're a Ghost. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Mutation Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "The world moves ten times faster whenever the player looks away"
+    ],
+    "configurableParameters": [
+      "speedMultiplier=10",
+      "trigger=cameraAway",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "camera direction -> global speed switch"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-block-is-spongy",
+    "displayName": "Minecraft But Every Block is Spongy",
+    "description": "A game mode challenge where Every Block is Spongy. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Game Mode Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Breaking one block changes every other block"
+    ],
+    "configurableParameters": [
+      "affectedSet=allBlocks",
+      "trigger=blockBreak",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "single break -> global block transformation"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-skeletons",
+    "displayName": "Minecraft But Mobs are Skeletons",
+    "description": "A modifier challenge where Mobs are Skeletons. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Modifier Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Walking is disabled; movement happens only via teleportation"
+    ],
+    "configurableParameters": [
+      "movementMode=teleportOnly",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "move input -> teleport destination"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-spider",
+    "displayName": "Minecraft But You're a Spider",
+    "description": "A rule change challenge where You're a Spider. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Rule Change Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every mob spawns with a randomized movement speed"
+    ],
+    "configurableParameters": [
+      "speedMin",
+      "speedMax",
+      "randomizeOnSpawn=true",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob spawn -> random speed assignment"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-end",
+    "displayName": "Minecraft But No End",
+    "description": "A extreme survival where No End. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Extreme Survival",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Crafting an item teleports the player to a random location"
+    ],
+    "configurableParameters": [
+      "trigger=craft",
+      "teleportRange=random",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "craft -> relocation"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-witches",
+    "displayName": "Minecraft But Mobs are Witches",
+    "description": "A minecraft challenge where Mobs are Witches. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Villagers/mobs can be captured and assigned player-like tasks",
+      "Forced workers chop, mine, farm, smelt, craft and build autonomously"
+    ],
+    "configurableParameters": [
+      "workerCount",
+      "taskQueue",
+      "targetResource",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "assign task -> worker performs it",
+      "gathered resources -> automates player progression"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-creeper",
+    "displayName": "Minecraft But You're a Creeper",
+    "description": "A minecraft but series where You're a Creeper. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft But Series",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Tools are crafted at massively enlarged scale"
+    ],
+    "configurableParameters": [
+      "toolScaleFactor",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "crafting -> oversized tool"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-block-is-slime",
+    "displayName": "Minecraft But Every Block is Slime",
+    "description": "A survival challenge where Every Block is Slime. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Survival Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Each mob killed makes the remaining mobs stronger"
+    ],
+    "configurableParameters": [
+      "strengthBuffPerKill",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob kill -> global mob buff"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-endermen",
+    "displayName": "Minecraft But Mobs are Endermen",
+    "description": "A hardcore challenge where Mobs are Endermen. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Hardcore Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "All biomes are generated at a drastically reduced size"
+    ],
+    "configurableParameters": [
+      "biomePatchSize=small",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "world gen -> micro-biomes"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-phantom",
+    "displayName": "Minecraft But You're a Phantom",
+    "description": "A randomized challenge where You're a Phantom. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Randomized Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Tools crafted by the player are also given to mobs"
+    ],
+    "configurableParameters": [
+      "trigger=craft",
+      "recipient=mobs",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "player craft -> mob equipment"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-nether",
+    "displayName": "Minecraft But No Nether",
+    "description": "A mutation challenge where No Nether. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Mutation Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "The player grows in size by eating"
+    ],
+    "configurableParameters": [
+      "growthPerFood",
+      "playerScale",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "eating -> player size increase"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-piglins",
+    "displayName": "Minecraft But Mobs are Piglins",
+    "description": "A game mode challenge where Mobs are Piglins. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Game Mode Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Each killed mob revives as a pet that joins the player's army"
+    ],
+    "configurableParameters": [
+      "petOnKill=true",
+      "armySize",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob kill -> converts to ally"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-zombie",
+    "displayName": "Minecraft But You're a Zombie",
+    "description": "A modifier challenge where You're a Zombie. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Modifier Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Each mob behaves as a randomly different mob type"
+    ],
+    "configurableParameters": [
+      "behaviorPool",
+      "randomizeOnSpawn=true",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob spawn -> swapped AI behaviour"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-block-is-moss",
+    "displayName": "Minecraft But Every Block is Moss",
+    "description": "A rule change challenge where Every Block is Moss. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Rule Change Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Mobs are disguised as different mob types"
+    ],
+    "configurableParameters": [
+      "disguisePool",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "visual appearance != actual mob type"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-iron-golems",
+    "displayName": "Minecraft But Mobs are Iron Golems",
+    "description": "A extreme survival where Mobs are Iron Golems. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Extreme Survival",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Overworld and Nether dimensions are swapped"
+    ],
+    "configurableParameters": [
+      "dimensionMapping=swapped",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "portal travel -> inverted dimension"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-skeleton",
+    "displayName": "Minecraft But You're a Skeleton",
+    "description": "A minecraft challenge where You're a Skeleton. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Killing any mob makes every mob hostile toward the player"
+    ],
+    "configurableParameters": [
+      "trigger=mobKill",
+      "aggression=allMobs",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "kill -> global aggro"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-overworld",
+    "displayName": "Minecraft But No Overworld",
+    "description": "A minecraft but series where No Overworld. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft But Series",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every mob spawns with a randomized movement speed"
+    ],
+    "configurableParameters": [
+      "speedMin",
+      "speedMax",
+      "randomizeOnSpawn=true",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob spawn -> random speed assignment"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-spawners",
+    "displayName": "Minecraft But Mobs are Spawners",
+    "description": "A survival challenge where Mobs are Spawners. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Survival Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 60 seconds the player must feed a Warden"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "feedTarget=warden",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer -> feeding requirement",
+      "failure -> warden aggression"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-witch",
+    "displayName": "Minecraft But You're a Witch",
+    "description": "A hardcore challenge where You're a Witch. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Hardcore Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Taking damage drops random items for the player"
+    ],
+    "configurableParameters": [
+      "trigger=damage",
+      "lootTable",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "damage -> random item grant"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-block-is-clay",
+    "displayName": "Minecraft But Every Block is Clay",
+    "description": "A randomized challenge where Every Block is Clay. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Randomized Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Core Minecraft rules are inverted",
+      "Complete Minecraft / defeat the Ender Dragon under the modified rules"
+    ],
+    "configurableParameters": [
+      "invertedRuleSet",
+      "ruleCount",
+      "goal=defeatEnderDragon",
+      "ruleSet",
+      "worldSeed"
+    ],
+    "interactions": [
+      "normal action -> opposite outcome",
+      "modified rule -> progression to End"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-magma-cubes",
+    "displayName": "Minecraft But Mobs are Magma Cubes",
+    "description": "A mutation challenge where Mobs are Magma Cubes. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Mutation Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Each killed mob revives as a pet that joins the player's army"
+    ],
+    "configurableParameters": [
+      "petOnKill=true",
+      "armySize",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob kill -> converts to ally"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-enderman",
+    "displayName": "Minecraft But You're a Enderman",
+    "description": "A game mode challenge where You're a Enderman. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Game Mode Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Movement consumes XP as a resource"
+    ],
+    "configurableParameters": [
+      "xpCostPerBlock",
+      "movementMode=costGated",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "move input -> XP deduction"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-ocean",
+    "displayName": "Minecraft But No Ocean",
+    "description": "A modifier challenge where No Ocean. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Modifier Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Mobs periodically or on-kill swap to different mob types"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=60",
+      "swapTrigger=kill/timer",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "trigger -> mob type substitution"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-snow-golems",
+    "displayName": "Minecraft But Mobs are Snow Golems",
+    "description": "A rule change challenge where Mobs are Snow Golems. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Rule Change Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every hit dealt to a mob also damages the player"
+    ],
+    "configurableParameters": [
+      "reflectionRatio=1",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "attack -> self-damage"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-slime",
+    "displayName": "Minecraft But You're a Slime",
+    "description": "A extreme survival where You're a Slime. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Extreme Survival",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Textures must be unlocked progressively before they render"
+    ],
+    "configurableParameters": [
+      "unlockCondition",
+      "textureCount",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "progression step -> texture unlocked"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-block-is-sand",
+    "displayName": "Minecraft But Every Block is Sand",
+    "description": "A minecraft challenge where Every Block is Sand. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Any mob can be sheared for resources"
+    ],
+    "configurableParameters": [
+      "shearable=allMobs",
+      "drops",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "shear action -> resource drop"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-blazes",
+    "displayName": "Minecraft But Mobs are Blazes",
+    "description": "A minecraft but series where Mobs are Blazes. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft But Series",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "The player's dogs function as their health/hearts"
+    ],
+    "configurableParameters": [
+      "dogCount=heartCount",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "dog loss -> player health loss"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-glow-squid",
+    "displayName": "Minecraft But You're a Glow Squid",
+    "description": "A survival challenge where You're a Glow Squid. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Survival Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every killed mob is replaced by two new random mobs"
+    ],
+    "configurableParameters": [
+      "spawnPerKill=2",
+      "mobPool=random",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "kill -> 2 mob spawns"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-mountains",
+    "displayName": "Minecraft But No Mountains",
+    "description": "A hardcore challenge where No Mountains. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Hardcore Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Player health decays every 5 seconds"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=5",
+      "healthPerTick",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> health loss"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-wardens",
+    "displayName": "Minecraft But Mobs are Wardens",
+    "description": "A randomized challenge where Mobs are Wardens. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Randomized Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every 30 seconds a new arbitrary rule/law is imposed"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=30",
+      "lawPool",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> new restriction"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-fox",
+    "displayName": "Minecraft But You're a Fox",
+    "description": "A mutation challenge where You're a Fox. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Mutation Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Core Minecraft rules are inverted"
+    ],
+    "configurableParameters": [
+      "invertedRuleSet",
+      "ruleCount",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "normal action -> opposite outcome"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-block-is-podzol",
+    "displayName": "Minecraft But Every Block is Podzol",
+    "description": "A game mode challenge where Every Block is Podzol. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Game Mode Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Breaking a block converts an entire chunk to bedrock"
+    ],
+    "configurableParameters": [
+      "affectedArea=chunk",
+      "blockOverride=bedrock",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "block break -> chunk-wide bedrock"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-axolotls",
+    "displayName": "Minecraft But Mobs are Axolotls",
+    "description": "A modifier challenge where Mobs are Axolotls. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Modifier Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Crafted items disappear 5 seconds after crafting"
+    ],
+    "configurableParameters": [
+      "ttlSeconds=5",
+      "trigger=craft",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "craft -> timed item deletion"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-camel",
+    "displayName": "Minecraft But You're a Camel",
+    "description": "A rule change challenge where You're a Camel. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Rule Change Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Fifty percent of all transactions are taxed away"
+    ],
+    "configurableParameters": [
+      "taxRate=0.5",
+      "trigger=transaction",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "item sale -> 50% loss"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-forests",
+    "displayName": "Minecraft But No Forests",
+    "description": "A extreme survival where No Forests. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Extreme Survival",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Each craft costs more resources than the last"
+    ],
+    "configurableParameters": [
+      "costMultiplier",
+      "trigger=craft",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "craft count -> rising cost"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-allays",
+    "displayName": "Minecraft But Mobs are Allays",
+    "description": "A minecraft challenge where Mobs are Allays. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft Challenge",
+    "difficulty": "Normal",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Killing a mob replaces the player's maximum health with that mob's health",
+      "Complete Minecraft / defeat the Ender Dragon under the modified rules"
+    ],
+    "configurableParameters": [
+      "healthSource=mobType",
+      "trigger=mobKill",
+      "goal=defeatEnderDragon",
+      "ruleSet",
+      "worldSeed"
+    ],
+    "interactions": [
+      "mob kill -> max health swap",
+      "modified rule -> progression to End"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-goat",
+    "displayName": "Minecraft But You're a Goat",
+    "description": "A minecraft but series where You're a Goat. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Minecraft But Series",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Killing mobs earns currency"
+    ],
+    "configurableParameters": [
+      "rewardPerKill",
+      "currencyItem",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob kill -> payout"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-block-is-mycelium",
+    "displayName": "Minecraft But Every Block is Mycelium",
+    "description": "A survival challenge where Every Block is Mycelium. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Survival Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Tool types and functions are shuffled"
+    ],
+    "configurableParameters": [
+      "toolMapping=shuffled",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "tool use -> unexpected result"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-frogs",
+    "displayName": "Minecraft But Mobs are Frogs",
+    "description": "A hardcore challenge where Mobs are Frogs. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Hardcore Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Breaking one block deletes every block"
+    ],
+    "configurableParameters": [
+      "affectedSet=allBlocks",
+      "trigger=blockBreak",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "single break -> world-wide deletion"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-mooshroom",
+    "displayName": "Minecraft But You're a Mooshroom",
+    "description": "A randomized challenge where You're a Mooshroom. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Randomized Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Every killed mob is replaced by two new random mobs"
+    ],
+    "configurableParameters": [
+      "spawnPerKill=2",
+      "mobPool=random",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "kill -> 2 mob spawns"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-no-deserts",
+    "displayName": "Minecraft But No Deserts",
+    "description": "A mutation challenge where No Deserts. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Mutation Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Textures are stripped from blocks every second"
+    ],
+    "configurableParameters": [
+      "intervalSeconds=1",
+      "affected=allBlocks",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "timer tick -> texture removal"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-guardians",
+    "displayName": "Minecraft But Mobs are Guardians",
+    "description": "A game mode challenge where Mobs are Guardians. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Game Mode Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "The player is leashed to a mob and constrained by its movement"
+    ],
+    "configurableParameters": [
+      "leashRange",
+      "anchorMob",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob movement -> player dragged along"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-you-re-a-dolphin",
+    "displayName": "Minecraft But You're a Dolphin",
+    "description": "A modifier challenge where You're a Dolphin. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Modifier Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Each block can be broken only one time"
+    ],
+    "configurableParameters": [
+      "breakLimit=1",
+      "scope=perBlock",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "block broken -> permanently unbreakable"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-every-block-is-mangrove",
+    "displayName": "Minecraft But Every Block is Mangrove",
+    "description": "A rule change challenge where Every Block is Mangrove. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Rule Change Challenge",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Complete Minecraft / defeat the Ender Dragon under the modified rules"
+    ],
+    "configurableParameters": [
+      "goal=defeatEnderDragon",
+      "ruleSet",
+      "worldSeed"
+    ],
+    "interactions": [
+      "modified rule -> progression to End"
+    ],
+    "favourite": false,
+    "custom": false
+  },
+  {
+    "id": "minecraft-but-mobs-are-striders",
+    "displayName": "Minecraft But Mobs are Striders",
+    "description": "A extreme survival where Mobs are Striders. Based on popular Minecraft short-form challenge concepts.",
+    "category": "Extreme Survival",
+    "difficulty": "Easy",
+    "status": "IMPLEMENTED",
+    "videoUrl": "",
+    "videoDate": "",
+    "dateVerified": false,
+    "tags": [],
+    "modifiers": [],
+    "mechanics": [
+      "Killing a mob swaps the player's and mob's health values"
+    ],
+    "configurableParameters": [
+      "trigger=mobKill",
+      "swap=health",
+      "worldSeed",
+      "ruleSet"
+    ],
+    "interactions": [
+      "mob kill -> health exchange"
+    ],
+    "favourite": false,
+    "custom": false
+  }
+]
