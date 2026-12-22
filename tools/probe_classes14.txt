@@ -1,0 +1,3 @@
+net.minecraft.client.gui.GuiGraphicsExtractor
+net.minecraft.client.gui.components.Button$Builder
+net.minecraft.client.gui.components.events.AbstractContainerEventHandler

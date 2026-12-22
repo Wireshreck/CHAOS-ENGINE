@@ -1,0 +1,16 @@
+net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents$AfterDamage
+net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents$AfterDeath
+net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents$AllowDamage
+net.fabricmc.fabric.api.entity.event.v1.ServerEntityCombatEvents$AfterKilledOtherEntity
+net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents$After
+net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents$Before
+net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents$EndLevelTick
+net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents$ServerStarted
+net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents$ServerStopping
+net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents$Load
+net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents$Unload
+net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking$PlayPayloadHandler
+net.fabricmc.fabric.api.event.player.AttackEntityCallback
+net.fabricmc.fabric.api.event.player.UseEntityCallback
+net.fabricmc.fabric.api.event.player.UseItemCallback
+net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents$Canceled

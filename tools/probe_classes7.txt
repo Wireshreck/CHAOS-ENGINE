@@ -1,0 +1,2 @@
+net.minecraft.tags.DamageTypeTags
+net.minecraft.world.damagesource.DamageSource

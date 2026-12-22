@@ -1,0 +1,265 @@
+===== net.minecraft.core.RegistryAccess =====
+Compiled from "RegistryAccess.java"
+public interface net.minecraft.core.RegistryAccess extends net.minecraft.core.HolderLookup$Provider {
+  public static final org.slf4j.Logger LOGGER;
+  public static final net.minecraft.core.RegistryAccess$Frozen EMPTY;
+  public abstract <E> java.util.Optional<net.minecraft.core.Registry<E>> lookup(net.minecraft.resources.ResourceKey<? extends net.minecraft.core.Registry<? extends E>>);
+  public default <E> net.minecraft.core.Registry<E> lookupOrThrow(net.minecraft.resources.ResourceKey<? extends net.minecraft.core.Registry<? extends E>>);
+  public abstract java.util.stream.Stream<net.minecraft.core.RegistryAccess$RegistryEntry<?>> registries();
+  public default java.util.stream.Stream<net.minecraft.resources.ResourceKey<? extends net.minecraft.core.Registry<?>>> listRegistryKeys();
+  public static net.minecraft.core.RegistryAccess$Frozen fromRegistryOfRegistries(net.minecraft.core.Registry<? extends net.minecraft.core.Registry<?>>);
+  public default net.minecraft.core.RegistryAccess$Frozen freeze();
+  public default net.minecraft.core.HolderLookup$RegistryLookup lookupOrThrow(net.minecraft.resources.ResourceKey);
+  public default net.minecraft.core.HolderGetter lookupOrThrow(net.minecraft.resources.ResourceKey);
+}
+
+===== net.minecraft.core.registries.BuiltInRegistries =====
+Compiled from "BuiltInRegistries.java"
+public class net.minecraft.core.registries.BuiltInRegistries {
+  public static final net.minecraft.core.component.DataComponentInitializers DATA_COMPONENT_INITIALIZERS;
+  public static final net.minecraft.core.DefaultedRegistry<net.minecraft.world.level.gameevent.GameEvent> GAME_EVENT;
+  public static final net.minecraft.core.Registry<net.minecraft.sounds.SoundEvent> SOUND_EVENT;
+  public static final net.minecraft.core.DefaultedRegistry<net.minecraft.world.level.material.Fluid> FLUID;
+  public static final net.minecraft.core.Registry<net.minecraft.world.effect.MobEffect> MOB_EFFECT;
+  public static final net.minecraft.core.DefaultedRegistry<net.minecraft.world.level.block.Block> BLOCK;
+  public static final net.minecraft.core.Registry<net.minecraft.util.debug.DebugSubscription<?>> DEBUG_SUBSCRIPTION;
+  public static final net.minecraft.core.DefaultedRegistry<net.minecraft.world.entity.EntityType<?>> ENTITY_TYPE;
+  public static final net.minecraft.core.DefaultedRegistry<net.minecraft.world.item.Item> ITEM;
+  public static final net.minecraft.core.Registry<net.minecraft.world.item.alchemy.Potion> POTION;
+  public static final net.minecraft.core.Registry<net.minecraft.core.particles.ParticleType<?>> PARTICLE_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.block.entity.BlockEntityType<?>> BLOCK_ENTITY_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.resources.Identifier> CUSTOM_STAT;
+  public static final net.minecraft.core.DefaultedRegistry<net.minecraft.world.level.chunk.status.ChunkStatus> CHUNK_STATUS;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.structure.templatesystem.RuleTestType<?>> RULE_TEST;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.structure.templatesystem.rule.blockentity.RuleBlockEntityModifierType<?>> RULE_BLOCK_ENTITY_MODIFIER;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.structure.templatesystem.PosRuleTestType<?>> POS_RULE_TEST;
+  public static final net.minecraft.core.Registry<net.minecraft.world.inventory.MenuType<?>> MENU;
+  public static final net.minecraft.core.Registry<net.minecraft.world.item.crafting.RecipeType<?>> RECIPE_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.item.crafting.RecipeSerializer<?>> RECIPE_SERIALIZER;
+  public static final net.minecraft.core.Registry<net.minecraft.world.entity.ai.attributes.Attribute> ATTRIBUTE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.gameevent.PositionSourceType<?>> POSITION_SOURCE_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.commands.synchronization.ArgumentTypeInfo<?, ?>> COMMAND_ARGUMENT_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.stats.StatType<?>> STAT_TYPE;
+  public static final net.minecraft.core.DefaultedRegistry<net.minecraft.world.entity.npc.villager.VillagerType> VILLAGER_TYPE;
+  public static final net.minecraft.core.DefaultedRegistry<net.minecraft.world.entity.npc.villager.VillagerProfession> VILLAGER_PROFESSION;
+  public static final net.minecraft.core.Registry<net.minecraft.world.entity.ai.village.poi.PoiType> POINT_OF_INTEREST_TYPE;
+  public static final net.minecraft.core.DefaultedRegistry<net.minecraft.world.entity.ai.memory.MemoryModuleType<?>> MEMORY_MODULE_TYPE;
+  public static final net.minecraft.core.DefaultedRegistry<net.minecraft.world.entity.ai.sensing.SensorType<?>> SENSOR_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.entity.schedule.Activity> ACTIVITY;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer>> LOOT_POOL_ENTRY_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.storage.loot.functions.LootItemFunction>> LOOT_FUNCTION_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.storage.loot.predicates.LootItemCondition>> LOOT_CONDITION_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.storage.loot.providers.number.floats.ContextFloatProvider>> CONTEXT_FLOAT_PROVIDER_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProvider>> CONTEXT_INT_PROVIDER_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.storage.loot.providers.nbt.NbtProvider>> LOOT_NBT_PROVIDER_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.storage.loot.providers.score.ScoreboardNameProvider>> LOOT_SCORE_PROVIDER_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.util.valueproviders.FloatProvider>> FLOAT_PROVIDER_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.util.valueproviders.IntProvider>> INT_PROVIDER_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.heightproviders.HeightProviderType<?>> HEIGHT_PROVIDER_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.blockpredicates.BlockPredicateType<?>> BLOCK_PREDICATE_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.levelgen.carver.WorldCarver>> CARVER_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.levelgen.feature.Feature>> FEATURE_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.levelgen.structure.placement.StructurePlacement>> STRUCTURE_PLACEMENT;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.structure.pieces.StructurePieceType> STRUCTURE_PIECE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.structure.StructureType<?>> STRUCTURE_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.levelgen.placement.PlacementModifier>> PLACEMENT_MODIFIER_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider>> BLOCK_STATE_PROVIDER_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.feature.foliageplacers.FoliagePlacerType<?>> FOLIAGE_PLACER_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.feature.trunkplacers.TrunkPlacerType<?>> TRUNK_PLACER_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.feature.rootplacers.RootPlacerType<?>> ROOT_PLACER_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType<?>> TREE_DECORATOR_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.feature.featuresize.FeatureSizeType<?>> FEATURE_SIZE_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.biome.BiomeSource>> BIOME_SOURCE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.chunk.ChunkGenerator>> CHUNK_GENERATOR;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.levelgen.material.condition.MaterialCondition>> MATERIAL_CONDITION_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.levelgen.material.rule.MaterialRule>> MATERIAL_RULE_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.levelgen.densityfunction.DensityFunction>> DENSITY_FUNCTION_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessor>> STRUCTURE_PROCESSOR;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.structure.pools.StructurePoolElementType<?>> STRUCTURE_POOL_ELEMENT;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.level.levelgen.structure.pools.alias.PoolAliasBinding>> POOL_ALIAS_BINDING_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.item.CreativeModeTab> CREATIVE_MODE_TAB;
+  public static final net.minecraft.core.Registry<net.minecraft.advancements.triggers.CriterionTrigger<?>> TRIGGER_TYPES;
+  public static final net.minecraft.core.Registry<net.minecraft.network.chat.numbers.NumberFormatType<?>> NUMBER_FORMAT_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.core.component.DataComponentType<?>> DATA_COMPONENT_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.gamerules.GameRule<?>> GAME_RULE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.Codec<? extends net.minecraft.advancements.predicates.entity.EntitySubPredicate>> ENTITY_SUB_PREDICATE_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.core.component.predicates.DataComponentPredicate$Type<?>> DATA_COMPONENT_PREDICATE_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.level.saveddata.maps.MapDecorationType> MAP_DECORATION_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.core.component.DataComponentType<?>> ENCHANTMENT_EFFECT_COMPONENT_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.item.enchantment.LevelBasedValue>> ENCHANTMENT_LEVEL_BASED_VALUE_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.item.enchantment.effects.EnchantmentEntityEffect>> ENCHANTMENT_ENTITY_EFFECT_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.item.enchantment.effects.EnchantmentLocationBasedEffect>> ENCHANTMENT_LOCATION_BASED_EFFECT_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.item.enchantment.effects.EnchantmentValueEffect>> ENCHANTMENT_VALUE_EFFECT_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.item.enchantment.providers.EnchantmentProvider>> ENCHANTMENT_PROVIDER_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.item.consume_effects.ConsumeEffect$Type<?>> CONSUME_EFFECT_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.item.crafting.display.RecipeDisplay$Type<?>> RECIPE_DISPLAY;
+  public static final net.minecraft.core.Registry<net.minecraft.world.item.crafting.display.SlotDisplay$Type<?>> SLOT_DISPLAY;
+  public static final net.minecraft.core.Registry<net.minecraft.world.item.crafting.RecipeBookCategory> RECIPE_BOOK_CATEGORY;
+  public static final net.minecraft.core.Registry<net.minecraft.server.level.TicketType> TICKET_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.server.jsonrpc.IncomingRpcMethod<?, ?>> INCOMING_RPC_METHOD;
+  public static final net.minecraft.core.Registry<net.minecraft.server.jsonrpc.OutgoingRpcMethod<?, ?>> OUTGOING_RPC_METHOD;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.gametest.framework.TestEnvironmentDefinition<?>>> TEST_ENVIRONMENT_DEFINITION_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.gametest.framework.GameTestInstance>> TEST_INSTANCE_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.entity.variant.SpawnCondition>> SPAWN_CONDITION_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.server.dialog.Dialog>> DIALOG_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.server.dialog.action.Action>> DIALOG_ACTION_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.server.dialog.input.InputControl>> INPUT_CONTROL_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.server.dialog.body.DialogBody>> DIALOG_BODY_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.server.permissions.Permission>> PERMISSION_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.server.permissions.PermissionCheck>> PERMISSION_CHECK_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.attribute.EnvironmentAttribute<?>> ENVIRONMENT_ATTRIBUTE;
+  public static final net.minecraft.core.Registry<net.minecraft.world.attribute.AttributeType<?>> ATTRIBUTE_TYPE;
+  public static final net.minecraft.core.Registry<com.mojang.serialization.MapCodec<? extends net.minecraft.world.item.slot.SlotSource>> SLOT_SOURCE_TYPE;
+  public static final net.minecraft.core.Registry<net.minecraft.util.context.ContextKeySet> CONTEXT_KEY_SET;
+  public static final net.minecraft.core.Registry<java.util.function.Consumer<net.minecraft.gametest.framework.GameTestHelper>> TEST_FUNCTION;
+  public static final net.minecraft.core.Registry<? extends net.minecraft.core.Registry<?>> REGISTRY;
+  public net.minecraft.core.registries.BuiltInRegistries();
+  public static void bootStrap();
+  public static <T> net.minecraft.core.HolderGetter<T> acquireBootstrapRegistrationLookup(net.minecraft.core.Registry<T>);
+}
+
+===== net.minecraft.core.Registry =====
+Compiled from "Registry.java"
+public interface net.minecraft.core.Registry<T> extends net.minecraft.core.IdMap<T>, com.mojang.serialization.Keyable, net.minecraft.core.HolderLookup$RegistryLookup<T> {
+  public abstract net.minecraft.resources.ResourceKey<? extends net.minecraft.core.Registry<T>> key();
+  public default com.mojang.serialization.Codec<T> byNameCodec();
+  public default com.mojang.serialization.Codec<net.minecraft.core.Holder<T>> holderByNameCodec();
+  public default <U> java.util.stream.Stream<U> keys(com.mojang.serialization.DynamicOps<U>);
+  public abstract net.minecraft.resources.Identifier getKey(T);
+  public abstract java.util.Optional<net.minecraft.resources.ResourceKey<T>> getResourceKey(T);
+  public abstract int getId(T);
+  public abstract T getValue(net.minecraft.resources.ResourceKey<T>);
+  public abstract T getValue(net.minecraft.resources.Identifier);
+  public abstract java.util.Optional<net.minecraft.core.RegistrationInfo> registrationInfo(net.minecraft.resources.ResourceKey<T>);
+  public default java.util.Optional<T> getOptional(net.minecraft.resources.Identifier);
+  public default java.util.Optional<T> getOptional(net.minecraft.resources.ResourceKey<T>);
+  public abstract java.util.Optional<net.minecraft.core.Holder$Reference<T>> getAny();
+  public default T getValueOrThrow(net.minecraft.resources.ResourceKey<T>);
+  public abstract java.util.Set<net.minecraft.resources.Identifier> keySet();
+  public abstract java.util.Set<java.util.Map$Entry<net.minecraft.resources.ResourceKey<T>, T>> entrySet();
+  public abstract java.util.Set<net.minecraft.resources.ResourceKey<T>> registryKeySet();
+  public abstract java.util.Optional<net.minecraft.core.Holder$Reference<T>> getRandom(net.minecraft.util.RandomSource);
+  public default java.util.stream.Stream<T> stream();
+  public abstract boolean containsKey(net.minecraft.resources.Identifier);
+  public abstract boolean containsKey(net.minecraft.resources.ResourceKey<T>);
+  public static <T> T register(net.minecraft.core.Registry<? super T>, java.lang.String, T);
+  public static <V, T extends V> T register(net.minecraft.core.Registry<V>, net.minecraft.resources.Identifier, T);
+  public static <V, T extends V> T register(net.minecraft.core.Registry<V>, net.minecraft.resources.ResourceKey<V>, T);
+  public static <R, T extends R> net.minecraft.core.Holder$Reference<T> registerForHolder(net.minecraft.core.Registry<R>, net.minecraft.resources.ResourceKey<R>, T);
+  public static <R, T extends R> net.minecraft.core.Holder$Reference<T> registerForHolder(net.minecraft.core.Registry<R>, net.minecraft.resources.Identifier, T);
+  public abstract net.minecraft.core.Registry<T> freeze();
+  public abstract net.minecraft.core.Holder$Reference<T> createIntrusiveHolder(T);
+  public abstract java.util.Optional<net.minecraft.core.Holder$Reference<T>> get(int);
+  public abstract java.util.Optional<net.minecraft.core.Holder$Reference<T>> get(net.minecraft.resources.Identifier);
+  public abstract net.minecraft.core.Holder<T> wrapAsHolder(T);
+  public default java.lang.Iterable<net.minecraft.core.Holder<T>> getTagOrEmpty(net.minecraft.tags.TagKey<T>);
+  public abstract java.util.stream.Stream<net.minecraft.core.HolderSet$Named<T>> getTags();
+  public default net.minecraft.core.IdMap<net.minecraft.core.Holder<T>> asHolderIdMap();
+  public abstract net.minecraft.core.Registry$PendingTags<T> prepareTagReload(net.minecraft.tags.TagLoader$LoadResult<T>);
+  public abstract net.minecraft.core.component.DataComponentLookup<T> componentLookup();
+}
+
+===== net.minecraft.resources.Identifier =====
+Compiled from "Identifier.java"
+public final class net.minecraft.resources.Identifier implements java.lang.Comparable<net.minecraft.resources.Identifier> {
+  public static final com.mojang.serialization.Codec<net.minecraft.resources.Identifier> CODEC;
+  public static final net.minecraft.network.codec.StreamCodec<io.netty.buffer.ByteBuf, net.minecraft.resources.Identifier> STREAM_CODEC;
+  public static final com.mojang.brigadier.exceptions.SimpleCommandExceptionType ERROR_INVALID;
+  public static final char NAMESPACE_SEPARATOR;
+  public static final java.lang.String DEFAULT_NAMESPACE;
+  public static final java.lang.String REALMS_NAMESPACE;
+  public static final java.lang.String ALLOWED_NAMESPACE_CHARACTERS;
+  public static net.minecraft.resources.Identifier fromNamespaceAndPath(java.lang.String, java.lang.String);
+  public static net.minecraft.resources.Identifier parse(java.lang.String);
+  public static net.minecraft.resources.Identifier withDefaultNamespace(java.lang.String);
+  public static net.minecraft.resources.Identifier tryParse(java.lang.String);
+  public static net.minecraft.resources.Identifier tryBuild(java.lang.String, java.lang.String);
+  public static net.minecraft.resources.Identifier bySeparator(java.lang.String, char);
+  public static net.minecraft.resources.Identifier tryBySeparator(java.lang.String, char);
+  public static com.mojang.serialization.DataResult<net.minecraft.resources.Identifier> read(java.lang.String);
+  public java.lang.String getPath();
+  public java.lang.String getNamespace();
+  public net.minecraft.resources.Identifier withPath(java.lang.String);
+  public net.minecraft.resources.Identifier withPath(java.util.function.UnaryOperator<java.lang.String>);
+  public net.minecraft.resources.Identifier withPrefix(java.lang.String);
+  public net.minecraft.resources.Identifier withSuffix(java.lang.String);
+  public java.lang.String toString();
+  public boolean equals(java.lang.Object);
+  public int hashCode();
+  public int compareTo(net.minecraft.resources.Identifier);
+  public java.nio.file.Path resolveAgainst(java.nio.file.Path);
+  public java.lang.String toDebugFileName();
+  public java.lang.String toLanguageKey();
+  public java.lang.String toShortLanguageKey();
+  public java.lang.String toShortString();
+  public java.lang.String toLanguageKey(java.lang.String);
+  public java.lang.String toLanguageKey(java.lang.String, java.lang.String);
+  public static net.minecraft.resources.Identifier read(com.mojang.brigadier.StringReader) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+  public static net.minecraft.resources.Identifier readNonEmpty(com.mojang.brigadier.StringReader) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+  public static boolean isAllowedInIdentifier(char);
+  public static boolean isValidPath(java.lang.String);
+  public static boolean isValidNamespace(java.lang.String);
+  public static boolean validPathChar(char);
+  public int compareTo(java.lang.Object);
+}
+
+===== net.minecraft.world.entity.EntitySpawnReason =====
+Compiled from "EntitySpawnReason.java"
+public final class net.minecraft.world.entity.EntitySpawnReason extends java.lang.Enum<net.minecraft.world.entity.EntitySpawnReason> {
+  public static final net.minecraft.world.entity.EntitySpawnReason NATURAL;
+  public static final net.minecraft.world.entity.EntitySpawnReason CHUNK_GENERATION;
+  public static final net.minecraft.world.entity.EntitySpawnReason SPAWNER;
+  public static final net.minecraft.world.entity.EntitySpawnReason STRUCTURE;
+  public static final net.minecraft.world.entity.EntitySpawnReason BREEDING;
+  public static final net.minecraft.world.entity.EntitySpawnReason MOB_SUMMONED;
+  public static final net.minecraft.world.entity.EntitySpawnReason JOCKEY;
+  public static final net.minecraft.world.entity.EntitySpawnReason EVENT;
+  public static final net.minecraft.world.entity.EntitySpawnReason CONVERSION;
+  public static final net.minecraft.world.entity.EntitySpawnReason REINFORCEMENT;
+  public static final net.minecraft.world.entity.EntitySpawnReason TRIGGERED;
+  public static final net.minecraft.world.entity.EntitySpawnReason BUCKET;
+  public static final net.minecraft.world.entity.EntitySpawnReason SPAWN_ITEM_USE;
+  public static final net.minecraft.world.entity.EntitySpawnReason COMMAND;
+  public static final net.minecraft.world.entity.EntitySpawnReason DISPENSER;
+  public static final net.minecraft.world.entity.EntitySpawnReason PATROL;
+  public static final net.minecraft.world.entity.EntitySpawnReason TRIAL_SPAWNER;
+  public static final net.minecraft.world.entity.EntitySpawnReason LOAD;
+  public static final net.minecraft.world.entity.EntitySpawnReason DIMENSION_TRAVEL;
+  public static net.minecraft.world.entity.EntitySpawnReason[] values();
+  public static net.minecraft.world.entity.EntitySpawnReason valueOf(java.lang.String);
+  public static boolean isSpawner(net.minecraft.world.entity.EntitySpawnReason);
+  public static boolean ignoresLightRequirements(net.minecraft.world.entity.EntitySpawnReason);
+}
+
+===== net.minecraft.world.level.GameRules =====
+javap.exe : Error: class not found: net.minecraft.world.level.GameRules
+At C:\Users\User\Documents\ChaosEngine\tools\probe-api.ps1:16 char:12
++     $res = & javap -classpath $cp -public $c 2>&1
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: class no...level.GameRules:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+===== net.minecraft.world.level.GameRules$IntegerValue =====
+javap.exe : Error: class not found: net.minecraft.world.level.GameRules$IntegerValue
+At C:\Users\User\Documents\ChaosEngine\tools\probe-api.ps1:16 char:12
++     $res = & javap -classpath $cp -public $c 2>&1
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: class no...es$IntegerValue:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+===== net.minecraft.world.level.GameRules$BooleanValue =====
+javap.exe : Error: class not found: net.minecraft.world.level.GameRules$BooleanValue
+At C:\Users\User\Documents\ChaosEngine\tools\probe-api.ps1:16 char:12
++     $res = & javap -classpath $cp -public $c 2>&1
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: class no...es$BooleanValue:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+===== net.minecraft.world.level.GameRules$Key =====
+javap.exe : Error: class not found: net.minecraft.world.level.GameRules$Key
+At C:\Users\User\Documents\ChaosEngine\tools\probe-api.ps1:16 char:12
++     $res = & javap -classpath $cp -public $c 2>&1
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: class no...l.GameRules$Key:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+

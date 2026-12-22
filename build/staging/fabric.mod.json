@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "chaos-engine",
+  "version": "1.0.0",
+  "name": "CHAOS ENGINE",
+  "description": "A massive collection of independently configurable Minecraft gameplay modifiers. One mod, hundreds of modifiers, thousands of possible combinations.",
+  "authors": ["Chaos Engine"],
+  "contact": {
+    "homepage": "https://github.com/chaos-engine"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.chaosengine.ChaosEngine"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "java": ">=25",
+    "minecraft": "~26.3-",
+    "fabric-api": "*"
+  }
+}

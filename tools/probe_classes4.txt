@@ -1,0 +1,9 @@
+net.minecraft.core.RegistryAccess
+net.minecraft.core.registries.BuiltInRegistries
+net.minecraft.core.Registry
+net.minecraft.resources.Identifier
+net.minecraft.world.entity.EntitySpawnReason
+net.minecraft.world.level.GameRules
+net.minecraft.world.level.GameRules$IntegerValue
+net.minecraft.world.level.GameRules$BooleanValue
+net.minecraft.world.level.GameRules$Key

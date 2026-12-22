@@ -1,0 +1,99 @@
+===== net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents$AfterDamage =====
+Compiled from "ServerLivingEntityEvents.java"
+public interface net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents$AfterDamage {
+  public abstract void afterDamage(net.minecraft.world.entity.LivingEntity, net.minecraft.world.damagesource.DamageSource, float, float, boolean);
+}
+
+===== net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents$AfterDeath =====
+Compiled from "ServerLivingEntityEvents.java"
+public interface net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents$AfterDeath {
+  public abstract void afterDeath(net.minecraft.world.entity.LivingEntity, net.minecraft.world.damagesource.DamageSource);
+}
+
+===== net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents$AllowDamage =====
+Compiled from "ServerLivingEntityEvents.java"
+public interface net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents$AllowDamage {
+  public abstract boolean allowDamage(net.minecraft.world.entity.LivingEntity, net.minecraft.world.damagesource.DamageSource, float);
+}
+
+===== net.fabricmc.fabric.api.entity.event.v1.ServerEntityCombatEvents$AfterKilledOtherEntity =====
+Compiled from "ServerEntityCombatEvents.java"
+public interface net.fabricmc.fabric.api.entity.event.v1.ServerEntityCombatEvents$AfterKilledOtherEntity {
+  public abstract void afterKilledOtherEntity(net.minecraft.server.level.ServerLevel, net.minecraft.world.entity.Entity, net.minecraft.world.entity.LivingEntity, net.minecraft.world.damagesource.DamageSource);
+}
+
+===== net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents$After =====
+Compiled from "PlayerBlockBreakEvents.java"
+public interface net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents$After {
+  public abstract void afterBlockBreak(net.minecraft.world.level.Level, net.minecraft.world.entity.player.Player, net.minecraft.core.BlockPos, net.minecraft.world.level.block.state.BlockState, net.minecraft.world.level.block.entity.BlockEntity);
+}
+
+===== net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents$Before =====
+Compiled from "PlayerBlockBreakEvents.java"
+public interface net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents$Before {
+  public abstract boolean beforeBlockBreak(net.minecraft.world.level.Level, net.minecraft.world.entity.player.Player, net.minecraft.core.BlockPos, net.minecraft.world.level.block.state.BlockState, net.minecraft.world.level.block.entity.BlockEntity);
+}
+
+===== net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents$EndLevelTick =====
+Compiled from "ServerTickEvents.java"
+public interface net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents$EndLevelTick {
+  public abstract void onEndTick(net.minecraft.server.level.ServerLevel);
+}
+
+===== net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents$ServerStarted =====
+Compiled from "ServerLifecycleEvents.java"
+public interface net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents$ServerStarted {
+  public abstract void onServerStarted(net.minecraft.server.MinecraftServer);
+}
+
+===== net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents$ServerStopping =====
+Compiled from "ServerLifecycleEvents.java"
+public interface net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents$ServerStopping {
+  public abstract void onServerStopping(net.minecraft.server.MinecraftServer);
+}
+
+===== net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents$Load =====
+Compiled from "ServerEntityEvents.java"
+public interface net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents$Load {
+  public abstract void onLoad(net.minecraft.world.entity.Entity, net.minecraft.server.level.ServerLevel);
+}
+
+===== net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents$Unload =====
+Compiled from "ServerEntityEvents.java"
+public interface net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents$Unload {
+  public abstract void onUnload(net.minecraft.world.entity.Entity, net.minecraft.server.level.ServerLevel);
+}
+
+===== net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking$PlayPayloadHandler =====
+Compiled from "ServerPlayNetworking.java"
+public interface net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking$PlayPayloadHandler<T extends net.minecraft.network.protocol.common.custom.CustomPacketPayload> {
+  public abstract void receive(T, net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking$Context);
+}
+
+===== net.fabricmc.fabric.api.event.player.AttackEntityCallback =====
+Compiled from "AttackEntityCallback.java"
+public interface net.fabricmc.fabric.api.event.player.AttackEntityCallback {
+  public static final net.fabricmc.fabric.api.event.Event<net.fabricmc.fabric.api.event.player.AttackEntityCallback> EVENT;
+  public abstract net.minecraft.world.InteractionResult interact(net.minecraft.world.entity.player.Player, net.minecraft.world.level.Level, net.minecraft.world.InteractionHand, net.minecraft.world.entity.Entity, net.minecraft.world.phys.EntityHitResult);
+}
+
+===== net.fabricmc.fabric.api.event.player.UseEntityCallback =====
+Compiled from "UseEntityCallback.java"
+public interface net.fabricmc.fabric.api.event.player.UseEntityCallback {
+  public static final net.fabricmc.fabric.api.event.Event<net.fabricmc.fabric.api.event.player.UseEntityCallback> EVENT;
+  public abstract net.minecraft.world.InteractionResult interact(net.minecraft.world.entity.player.Player, net.minecraft.world.level.Level, net.minecraft.world.InteractionHand, net.minecraft.world.entity.Entity, net.minecraft.world.phys.EntityHitResult);
+}
+
+===== net.fabricmc.fabric.api.event.player.UseItemCallback =====
+Compiled from "UseItemCallback.java"
+public interface net.fabricmc.fabric.api.event.player.UseItemCallback {
+  public static final net.fabricmc.fabric.api.event.Event<net.fabricmc.fabric.api.event.player.UseItemCallback> EVENT;
+  public abstract net.minecraft.world.InteractionResult interact(net.minecraft.world.entity.player.Player, net.minecraft.world.level.Level, net.minecraft.world.InteractionHand);
+}
+
+===== net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents$Canceled =====
+Compiled from "PlayerBlockBreakEvents.java"
+public interface net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents$Canceled {
+  public abstract void onBlockBreakCanceled(net.minecraft.world.level.Level, net.minecraft.world.entity.player.Player, net.minecraft.core.BlockPos, net.minecraft.world.level.block.state.BlockState, net.minecraft.world.level.block.entity.BlockEntity);
+}
+

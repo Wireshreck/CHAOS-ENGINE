@@ -1,0 +1,148 @@
+===== net.minecraft.world.entity.npc.villager.Villager =====
+Compiled from "Villager.java"
+public class net.minecraft.world.entity.npc.villager.Villager extends net.minecraft.world.entity.npc.villager.AbstractVillager implements net.minecraft.world.entity.npc.villager.VillagerDataHolder,net.minecraft.world.entity.ReputationEventHandler {
+  public static final int BREEDING_FOOD_THRESHOLD;
+  public static final float SPEED_MODIFIER;
+  public static final java.util.Map<net.minecraft.world.entity.ai.memory.MemoryModuleType<net.minecraft.core.GlobalPos>, java.util.function.BiPredicate<net.minecraft.world.entity.npc.villager.Villager, net.minecraft.core.Holder<net.minecraft.world.entity.ai.village.poi.PoiType>>> POI_MEMORIES;
+  public net.minecraft.world.entity.npc.villager.Villager(net.minecraft.world.entity.EntityType<? extends net.minecraft.world.entity.npc.villager.Villager>, net.minecraft.world.level.Level);
+  public net.minecraft.world.entity.ai.Brain<net.minecraft.world.entity.npc.villager.Villager> getBrain();
+  public void refreshBrain(net.minecraft.server.level.ServerLevel);
+  public static net.minecraft.world.entity.ai.attributes.AttributeSupplier$Builder createAttributes();
+  public void tick();
+  public net.minecraft.world.InteractionResult mobInteract(net.minecraft.world.entity.player.Player, net.minecraft.world.InteractionHand);
+  public void setTradingPlayer(net.minecraft.world.entity.player.Player);
+  public net.minecraft.world.entity.EntityDimensions getDefaultDimensions(net.minecraft.world.entity.Pose);
+  public boolean canRestock();
+  public void restock();
+  public boolean shouldRestock(net.minecraft.server.level.ServerLevel);
+  public static net.minecraft.world.entity.npc.villager.VillagerData createDefaultVillagerData();
+  public void postDataManipulated();
+  public boolean removeWhenFarAway(double);
+  public void playWorkSound();
+  public void setVillagerData(net.minecraft.world.entity.npc.villager.VillagerData);
+  public boolean getVillagerDataFinalized();
+  public void setVillagerDataFinalized(boolean);
+  public net.minecraft.world.entity.npc.villager.VillagerData getVillagerData();
+  public void setLastHurtByMob(net.minecraft.world.entity.LivingEntity);
+  public void die(net.minecraft.world.damagesource.DamageSource);
+  public void releasePoi(net.minecraft.world.entity.ai.memory.MemoryModuleType<net.minecraft.core.GlobalPos>);
+  public boolean canBreed();
+  public int getPlayerReputation(net.minecraft.world.entity.player.Player);
+  public void eatAndDigestFood();
+  public void setOffers(net.minecraft.world.item.trading.MerchantOffers);
+  public void handleEntityEvent(byte);
+  public net.minecraft.world.entity.SpawnGroupData finalizeSpawn(net.minecraft.world.level.ServerLevelAccessor, net.minecraft.world.DifficultyInstance, net.minecraft.world.entity.EntitySpawnReason, net.minecraft.world.entity.SpawnGroupData);
+  public net.minecraft.world.entity.npc.villager.Villager getBreedOffspring(net.minecraft.server.level.ServerLevel, net.minecraft.world.entity.AgeableMob);
+  public void thunderHit(net.minecraft.server.level.ServerLevel, net.minecraft.world.entity.LightningBolt);
+  public boolean wantsToPickUp(net.minecraft.server.level.ServerLevel, net.minecraft.world.item.ItemStack);
+  public boolean hasExcessFood();
+  public boolean wantsMoreFood();
+  public boolean hasFarmSeeds();
+  public void gossip(net.minecraft.server.level.ServerLevel, net.minecraft.world.entity.npc.villager.Villager, long);
+  public void spawnGolemIfNeeded(net.minecraft.server.level.ServerLevel, long, int);
+  public boolean wantsToSpawnGolem(long);
+  public void onReputationEventFrom(net.minecraft.world.entity.ai.village.ReputationEventType, net.minecraft.world.entity.Entity);
+  public int getVillagerXp();
+  public void setVillagerXp(int);
+  public net.minecraft.world.entity.ai.gossip.GossipContainer getGossips();
+  public void setGossips(net.minecraft.world.entity.ai.gossip.GossipContainer);
+  public void stopSleeping();
+  public <T> T get(net.minecraft.core.component.DataComponentType<? extends T>);
+  public net.minecraft.world.entity.AgeableMob getBreedOffspring(net.minecraft.server.level.ServerLevel, net.minecraft.world.entity.AgeableMob);
+}
+
+===== net.minecraft.world.entity.animal.wolf.Wolf =====
+Compiled from "Wolf.java"
+public class net.minecraft.world.entity.animal.wolf.Wolf extends net.minecraft.world.entity.TamableAnimal implements net.minecraft.world.entity.NeutralMob {
+  public static final net.minecraft.world.entity.ai.targeting.TargetingConditions$Selector PREY_SELECTOR;
+  public static final float DEFAULT_TAIL_ANGLE;
+  public net.minecraft.world.entity.animal.wolf.Wolf(net.minecraft.world.entity.EntityType<? extends net.minecraft.world.entity.animal.wolf.Wolf>, net.minecraft.world.level.Level);
+  public net.minecraft.resources.Identifier getTexture();
+  public <T> T get(net.minecraft.core.component.DataComponentType<? extends T>);
+  public static net.minecraft.world.entity.ai.attributes.AttributeSupplier$Builder createAttributes();
+  public net.minecraft.world.entity.SpawnGroupData finalizeSpawn(net.minecraft.world.level.ServerLevelAccessor, net.minecraft.world.DifficultyInstance, net.minecraft.world.entity.EntitySpawnReason, net.minecraft.world.entity.SpawnGroupData);
+  public void aiStep();
+  public void tick();
+  public void die(net.minecraft.world.damagesource.DamageSource);
+  public float getWetShade(float);
+  public float getShakeAnim(float);
+  public float getHeadRollAngle(float);
+  public int getMaxHeadXRot();
+  public boolean hurtServer(net.minecraft.server.level.ServerLevel, net.minecraft.world.damagesource.DamageSource, float);
+  public net.minecraft.world.InteractionResult mobInteract(net.minecraft.world.entity.player.Player, net.minecraft.world.InteractionHand);
+  public void handleEntityEvent(byte);
+  public float getTailAngle();
+  public boolean isFood(net.minecraft.world.item.ItemStack);
+  public int getMaxSpawnClusterSize();
+  public long getPersistentAngerEndTime();
+  public void setPersistentAngerEndTime(long);
+  public void startPersistentAngerTimer();
+  public net.minecraft.world.entity.EntityReference<net.minecraft.world.entity.LivingEntity> getPersistentAngerTarget();
+  public void setPersistentAngerTarget(net.minecraft.world.entity.EntityReference<net.minecraft.world.entity.LivingEntity>);
+  public net.minecraft.world.item.DyeColor getCollarColor();
+  public net.minecraft.world.entity.EntityDimensions getDefaultDimensions(net.minecraft.world.entity.Pose);
+  public net.minecraft.world.entity.animal.wolf.Wolf getBreedOffspring(net.minecraft.server.level.ServerLevel, net.minecraft.world.entity.AgeableMob);
+  public void setIsInterested(boolean);
+  public boolean canMate(net.minecraft.world.entity.animal.Animal);
+  public boolean isInterested();
+  public boolean wantsToAttack(net.minecraft.world.entity.LivingEntity, net.minecraft.world.entity.LivingEntity);
+  public boolean canBeLeashed();
+  public net.minecraft.world.phys.Vec3 getLeashOffset();
+  public static boolean checkWolfSpawnRules(net.minecraft.world.entity.EntityType<net.minecraft.world.entity.animal.wolf.Wolf>, net.minecraft.world.level.LevelAccessor, net.minecraft.world.entity.EntitySpawnReason, net.minecraft.core.BlockPos, net.minecraft.util.RandomSource);
+  public net.minecraft.world.entity.AgeableMob getBreedOffspring(net.minecraft.server.level.ServerLevel, net.minecraft.world.entity.AgeableMob);
+}
+
+===== net.minecraft.world.level.Level$ExplosionInteraction =====
+Compiled from "Level.java"
+public final class net.minecraft.world.level.Level$ExplosionInteraction extends java.lang.Enum<net.minecraft.world.level.Level$ExplosionInteraction> implements net.minecraft.util.StringRepresentable {
+  public static final net.minecraft.world.level.Level$ExplosionInteraction NONE;
+  public static final net.minecraft.world.level.Level$ExplosionInteraction BLOCK;
+  public static final net.minecraft.world.level.Level$ExplosionInteraction MOB;
+  public static final net.minecraft.world.level.Level$ExplosionInteraction TNT;
+  public static final net.minecraft.world.level.Level$ExplosionInteraction TRIGGER;
+  public static final com.mojang.serialization.Codec<net.minecraft.world.level.Level$ExplosionInteraction> CODEC;
+  public static net.minecraft.world.level.Level$ExplosionInteraction[] values();
+  public static net.minecraft.world.level.Level$ExplosionInteraction valueOf(java.lang.String);
+  public java.lang.String getSerializedName();
+}
+
+===== net.minecraft.world.clock.ClockManager =====
+Compiled from "ClockManager.java"
+public interface net.minecraft.world.clock.ClockManager {
+  public abstract net.minecraft.world.clock.ClockInstance getInstance(net.minecraft.core.Holder<net.minecraft.world.clock.WorldClock>);
+}
+
+===== net.minecraft.world.entity.npc.villager.VillagerProfession =====
+Compiled from "VillagerProfession.java"
+public final class net.minecraft.world.entity.npc.villager.VillagerProfession extends java.lang.Record {
+  public static final java.util.function.Predicate<net.minecraft.core.Holder<net.minecraft.world.entity.ai.village.poi.PoiType>> ALL_ACQUIRABLE_JOBS;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> NONE;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> ARMORER;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> BUTCHER;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> CARTOGRAPHER;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> CLERIC;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> FARMER;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> FISHERMAN;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> FLETCHER;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> LEATHERWORKER;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> LIBRARIAN;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> MASON;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> NITWIT;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> SHEPHERD;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> TOOLSMITH;
+  public static final net.minecraft.resources.ResourceKey<net.minecraft.world.entity.npc.villager.VillagerProfession> WEAPONSMITH;
+  public net.minecraft.world.entity.npc.villager.VillagerProfession(net.minecraft.network.chat.Component, java.util.function.Predicate<net.minecraft.core.Holder<net.minecraft.world.entity.ai.village.poi.PoiType>>, java.util.function.Predicate<net.minecraft.core.Holder<net.minecraft.world.entity.ai.village.poi.PoiType>>, com.google.common.collect.ImmutableSet<net.minecraft.world.item.Item>, com.google.common.collect.ImmutableSet<net.minecraft.world.level.block.Block>, net.minecraft.sounds.SoundEvent, it.unimi.dsi.fastutil.ints.Int2ObjectMap<net.minecraft.resources.ResourceKey<net.minecraft.world.item.trading.TradeSet>>);
+  public static net.minecraft.world.entity.npc.villager.VillagerProfession bootstrap(net.minecraft.core.Registry<net.minecraft.world.entity.npc.villager.VillagerProfession>);
+  public net.minecraft.resources.ResourceKey<net.minecraft.world.item.trading.TradeSet> getTrades(int);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public net.minecraft.network.chat.Component name();
+  public java.util.function.Predicate<net.minecraft.core.Holder<net.minecraft.world.entity.ai.village.poi.PoiType>> heldJobSite();
+  public java.util.function.Predicate<net.minecraft.core.Holder<net.minecraft.world.entity.ai.village.poi.PoiType>> acquirableJobSite();
+  public com.google.common.collect.ImmutableSet<net.minecraft.world.item.Item> requestedItems();
+  public com.google.common.collect.ImmutableSet<net.minecraft.world.level.block.Block> secondaryPoi();
+  public net.minecraft.sounds.SoundEvent workSound();
+  public it.unimi.dsi.fastutil.ints.Int2ObjectMap<net.minecraft.resources.ResourceKey<net.minecraft.world.item.trading.TradeSet>> tradeSetsByLevel();
+}
+

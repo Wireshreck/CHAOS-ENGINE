@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Fabric-Loader-Version: 0.19.3
+Fabric-Mapping-Namespace: official
+Created-By: Chaos Engine Builder
+ChaosEngine-Module: true

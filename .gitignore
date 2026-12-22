@@ -1,0 +1,37 @@
+# Build artifacts
+build/classes/
+build/test-classes/
+build/chaos-engine.jar
+build/staging/
+build/javac-*.args
+build/test-run*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Logs
+logs/
+
+# Backups
+backups/
+
+# Probe files
+probe*.java
+probe*/
+probe_*out/
+*.class
+
+# Scratch
+gen_builder.py
+gentest.py
+inspect_descbox.py
+roundtrip_test.py
+rt_out.txt
+t[1-4].py
+z_*.py

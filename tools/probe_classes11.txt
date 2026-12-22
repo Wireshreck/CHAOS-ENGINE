@@ -1,0 +1,4 @@
+net.fabricmc.fabric.api.networking.v1.ClientPlayNetworking
+net.minecraft.network.protocol.common.custom.CustomPacketPayload
+net.minecraft.network.codec.StreamCodec
+net.minecraft.network.RegistryFriendlyByteBuf

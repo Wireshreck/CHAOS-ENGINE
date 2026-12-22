@@ -1,0 +1,93 @@
+===== net.minecraft.world.entity.TamableAnimal =====
+Compiled from "TamableAnimal.java"
+public abstract class net.minecraft.world.entity.TamableAnimal extends net.minecraft.world.entity.animal.Animal implements net.minecraft.world.entity.OwnableEntity {
+  public static final int TELEPORT_WHEN_DISTANCE_IS_SQ;
+  public boolean canBeLeashed();
+  public void handleEntityEvent(byte);
+  public boolean isTame();
+  public void setTame(boolean, boolean);
+  public boolean isInSittingPose();
+  public void setInSittingPose(boolean);
+  public net.minecraft.world.entity.EntityReference<net.minecraft.world.entity.LivingEntity> getOwnerReference();
+  public void setOwner(net.minecraft.world.entity.LivingEntity);
+  public void setOwnerReference(net.minecraft.world.entity.EntityReference<net.minecraft.world.entity.LivingEntity>);
+  public void tame(net.minecraft.world.entity.player.Player);
+  public boolean canAttack(net.minecraft.world.entity.LivingEntity);
+  public boolean isOwnedBy(net.minecraft.world.entity.LivingEntity);
+  public boolean wantsToAttack(net.minecraft.world.entity.LivingEntity, net.minecraft.world.entity.LivingEntity);
+  public net.minecraft.world.scores.PlayerTeam getTeam();
+  public void die(net.minecraft.world.damagesource.DamageSource);
+  public boolean isOrderedToSit();
+  public void setOrderedToSit(boolean);
+  public void tryToTeleportToOwner();
+  public boolean shouldTryTeleportToOwner();
+  public final boolean unableToMoveToOwner();
+}
+
+===== net.minecraft.world.entity.npc.villager.Villager =====
+Compiled from "Villager.java"
+public class net.minecraft.world.entity.npc.villager.Villager extends net.minecraft.world.entity.npc.villager.AbstractVillager implements net.minecraft.world.entity.npc.villager.VillagerDataHolder,net.minecraft.world.entity.ReputationEventHandler {
+  public static final int BREEDING_FOOD_THRESHOLD;
+  public static final float SPEED_MODIFIER;
+  public static final java.util.Map<net.minecraft.world.entity.ai.memory.MemoryModuleType<net.minecraft.core.GlobalPos>, java.util.function.BiPredicate<net.minecraft.world.entity.npc.villager.Villager, net.minecraft.core.Holder<net.minecraft.world.entity.ai.village.poi.PoiType>>> POI_MEMORIES;
+  public net.minecraft.world.entity.npc.villager.Villager(net.minecraft.world.entity.EntityType<? extends net.minecraft.world.entity.npc.villager.Villager>, net.minecraft.world.level.Level);
+  public net.minecraft.world.entity.ai.Brain<net.minecraft.world.entity.npc.villager.Villager> getBrain();
+  public void refreshBrain(net.minecraft.server.level.ServerLevel);
+  public static net.minecraft.world.entity.ai.attributes.AttributeSupplier$Builder createAttributes();
+  public void tick();
+  public net.minecraft.world.InteractionResult mobInteract(net.minecraft.world.entity.player.Player, net.minecraft.world.InteractionHand);
+  public void setTradingPlayer(net.minecraft.world.entity.player.Player);
+  public net.minecraft.world.entity.EntityDimensions getDefaultDimensions(net.minecraft.world.entity.Pose);
+  public boolean canRestock();
+  public void restock();
+  public boolean shouldRestock(net.minecraft.server.level.ServerLevel);
+  public static net.minecraft.world.entity.npc.villager.VillagerData createDefaultVillagerData();
+  public void postDataManipulated();
+  public boolean removeWhenFarAway(double);
+  public void playWorkSound();
+  public void setVillagerData(net.minecraft.world.entity.npc.villager.VillagerData);
+  public boolean getVillagerDataFinalized();
+  public void setVillagerDataFinalized(boolean);
+  public net.minecraft.world.entity.npc.villager.VillagerData getVillagerData();
+  public void setLastHurtByMob(net.minecraft.world.entity.LivingEntity);
+  public void die(net.minecraft.world.damagesource.DamageSource);
+  public void releasePoi(net.minecraft.world.entity.ai.memory.MemoryModuleType<net.minecraft.core.GlobalPos>);
+  public boolean canBreed();
+  public int getPlayerReputation(net.minecraft.world.entity.player.Player);
+  public void eatAndDigestFood();
+  public void setOffers(net.minecraft.world.item.trading.MerchantOffers);
+  public void handleEntityEvent(byte);
+  public net.minecraft.world.entity.SpawnGroupData finalizeSpawn(net.minecraft.world.level.ServerLevelAccessor, net.minecraft.world.DifficultyInstance, net.minecraft.world.entity.EntitySpawnReason, net.minecraft.world.entity.SpawnGroupData);
+  public net.minecraft.world.entity.npc.villager.Villager getBreedOffspring(net.minecraft.server.level.ServerLevel, net.minecraft.world.entity.AgeableMob);
+  public void thunderHit(net.minecraft.server.level.ServerLevel, net.minecraft.world.entity.LightningBolt);
+  public boolean wantsToPickUp(net.minecraft.server.level.ServerLevel, net.minecraft.world.item.ItemStack);
+  public boolean hasExcessFood();
+  public boolean wantsMoreFood();
+  public boolean hasFarmSeeds();
+  public void gossip(net.minecraft.server.level.ServerLevel, net.minecraft.world.entity.npc.villager.Villager, long);
+  public void spawnGolemIfNeeded(net.minecraft.server.level.ServerLevel, long, int);
+  public boolean wantsToSpawnGolem(long);
+  public void onReputationEventFrom(net.minecraft.world.entity.ai.village.ReputationEventType, net.minecraft.world.entity.Entity);
+  public int getVillagerXp();
+  public void setVillagerXp(int);
+  public net.minecraft.world.entity.ai.gossip.GossipContainer getGossips();
+  public void setGossips(net.minecraft.world.entity.ai.gossip.GossipContainer);
+  public void stopSleeping();
+  public <T> T get(net.minecraft.core.component.DataComponentType<? extends T>);
+  public net.minecraft.world.entity.AgeableMob getBreedOffspring(net.minecraft.server.level.ServerLevel, net.minecraft.world.entity.AgeableMob);
+}
+
+===== net.minecraft.world.entity.Entity$RemovalReason =====
+Compiled from "Entity.java"
+public final class net.minecraft.world.entity.Entity$RemovalReason extends java.lang.Enum<net.minecraft.world.entity.Entity$RemovalReason> {
+  public static final net.minecraft.world.entity.Entity$RemovalReason KILLED;
+  public static final net.minecraft.world.entity.Entity$RemovalReason DISCARDED;
+  public static final net.minecraft.world.entity.Entity$RemovalReason UNLOADED_TO_CHUNK;
+  public static final net.minecraft.world.entity.Entity$RemovalReason UNLOADED_WITH_PLAYER;
+  public static final net.minecraft.world.entity.Entity$RemovalReason CHANGED_DIMENSION;
+  public static net.minecraft.world.entity.Entity$RemovalReason[] values();
+  public static net.minecraft.world.entity.Entity$RemovalReason valueOf(java.lang.String);
+  public boolean shouldDestroy();
+  public boolean shouldSave();
+}
+

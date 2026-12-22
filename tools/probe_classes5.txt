@@ -1,0 +1,5 @@
+net.minecraft.world.entity.npc.villager.Villager
+net.minecraft.world.entity.animal.wolf.Wolf
+net.minecraft.world.level.Level$ExplosionInteraction
+net.minecraft.world.clock.ClockManager
+net.minecraft.world.entity.npc.villager.VillagerProfession
